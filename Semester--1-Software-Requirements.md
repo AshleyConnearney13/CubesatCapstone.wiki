@@ -24,6 +24,6 @@ _10. The system shall capture and store received signal data for offline analysi
 
 _11. The system shall demodulate received signals using various modulation schemes, including DPSK._
 
-_12. The system shall support Differential Binary Phase Shift Keying (DBPSK) and Differential Quadrature Phase Shift Keying (DQPSK)._
+_12. The system shall support Differential Quadrature Phase Shift Keying (DQPSK)._
 
 Currently, these are the expected requirements for the integration of GNURadio into our project. We hope to use this software to give us a good visualization of what is happening.
