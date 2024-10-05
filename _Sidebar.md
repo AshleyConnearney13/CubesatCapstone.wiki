@@ -5,9 +5,9 @@
 * [Link to our Jira](https://taylop19.atlassian.net/jira/software/projects/CC/boards/4/backlog?epics=visible)
 
 **Engineering Notebooks**
-* [Guidelines On How to Update Notebook (If doing it through GitHub]()
+* [Guidelines On How to Update Notebook (If doing it through GitHub](https://github.com/AshleyConnearney13/CubesatCapstone/wiki/Guidelines-on-Engineering-Notebook)
 
-1. [Micah's Notebook]()
+1. [Micah's Notebook](https://github.com/AshleyConnearney13/CubesatCapstone/wiki/Micah's-Notebook)
 2. [Ashley's Notebook]()
 3. [Casey's Notebook]()
 4. [Peyton's Notebook]()
