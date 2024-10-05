@@ -1,7 +1,7 @@
 # Engineering Notebook
 
 ***
-Here, we can provide a link to a word doc, google doc, or record our progress right on this page.
+Here, we can provide a link to a word doc, google doc, or record our progress right on this page. For me, I will record it right on GitHub.
 
 ## Log
 
