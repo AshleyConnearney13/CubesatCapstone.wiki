@@ -1,6 +1,4 @@
-# Engineering Notebook Guide
-
-***
+# Guide
 
 You can provide a link to a word doc, google doc, or record our progress right on this page. I will list some useful actions the team can use when accomplishing this on GitHub.
 
