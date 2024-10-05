@@ -5,7 +5,7 @@
 * [Link to our Jira](https://taylop19.atlassian.net/jira/software/projects/CC/boards/4/backlog?epics=visible)
 
 **Engineering Notebooks**
-
+* [Guidelines On How to Update Notebook (If doing it through GitHub)()
 * [Micah's Notebook]()
 * [Ashley's Notebook]
 * [Casey's Notebook]
