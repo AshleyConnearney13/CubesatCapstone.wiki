@@ -1,1 +1,0 @@
-Here are the engineering notebooks of each of the members of the team.
