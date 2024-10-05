@@ -6,12 +6,13 @@
 
 **Engineering Notebooks**
 * [Guidelines On How to Update Notebook (If doing it through GitHub]()
-* [Micah's Notebook]()
-* [Ashley's Notebook]
-* [Casey's Notebook]
-* [Peyton's Notebook]
-* [Andres' Notebook]
-* [Lucien's Notebook]
+
+1. [Micah's Notebook]()
+2. [Ashley's Notebook]()
+3. [Casey's Notebook]()
+4. [Peyton's Notebook]()
+5. [Andres' Notebook]()
+6. [Lucien's Notebook]()
 
 **Software Requirements**
 
