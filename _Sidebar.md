@@ -8,11 +8,11 @@
 * [Guidelines On How to Update Notebook (If doing it through GitHub](https://github.com/AshleyConnearney13/CubesatCapstone/wiki/Guidelines-on-Engineering-Notebook)
 
 1. [Micah's Notebook](https://github.com/AshleyConnearney13/CubesatCapstone/wiki/Micah's-Notebook)
-2. [Ashley's Notebook]()
-3. [Casey's Notebook]()
-4. [Peyton's Notebook]()
-5. [Andres' Notebook]()
-6. [Lucien's Notebook]()
+2. [Ashley's Notebook](https://github.com/AshleyConnearney13/CubesatCapstone/wiki/Ashley's-Notebook)
+3. [Casey's Notebook](https://github.com/AshleyConnearney13/CubesatCapstone/wiki/Casey's-Notebook)
+4. [Peyton's Notebook](https://github.com/AshleyConnearney13/CubesatCapstone/wiki/Peyton's-Notebook)
+5. [Andres' Notebook](https://github.com/AshleyConnearney13/CubesatCapstone/wiki/Andres'-Notebook)
+6. [Lucien's Notebook](https://github.com/AshleyConnearney13/CubesatCapstone/wiki/Lucien's-Notebook)
 
 **Software Requirements**
 
