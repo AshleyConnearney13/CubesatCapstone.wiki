@@ -10,6 +10,4 @@ You can provide a link to a word doc, google doc, or record our progress right o
 * Worked with SDR software to connect SDR to Computer
 #### 10/07/2024
 * Created SDS and SRS documents
-* Created formatting and outline for each
-``#### MM/DD/YYYY`` Is what you can write to make the date appear as above follow it with
-``*`` to add bullet points to what you completed.
+
