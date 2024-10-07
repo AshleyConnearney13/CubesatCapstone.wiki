@@ -18,3 +18,7 @@ Here, we can provide a link to a word doc, google doc, or record our progress ri
 * Created the Engineering Notebook pages for team members.
 * Continued research on Linux issue: [Found possible solution](https://askubuntu.com/questions/285539/detect-and-mount-devices#:~:text=sudo%20lsusb%20will%20tell%20you%20what%20USB%20devices%20Linux%20detects.)
 
+#### 10/07/2024
+* Worked on SRS to move requirements to the document and reviewed the current list of requirements.
+* Continued work on getting connection from System to Linux.
+
