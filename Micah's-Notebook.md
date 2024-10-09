@@ -35,3 +35,8 @@ Here, we can provide a link to a word doc, google doc, or record our progress ri
 
 ![image](https://github.com/user-attachments/assets/11719df5-d507-41d5-aebd-f4f240d24a7b)
 
+* Installed dependencies like Volk to allow gnuRadio to work on Linux.
+
+![image](https://github.com/user-attachments/assets/29b64a5f-3fba-4cdb-af79-0f3df5653116)
+
+
