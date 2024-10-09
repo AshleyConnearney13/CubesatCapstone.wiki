@@ -21,4 +21,17 @@ Here, we can provide a link to a word doc, google doc, or record our progress ri
 #### 10/07/2024
 * Worked on SRS to move requirements to the document and reviewed the current list of requirements.
 * Continued work on getting connection from System to Linux.
+* Was able to get the hackrf to be recognized on Linux system.
+
+![image](https://github.com/user-attachments/assets/d2b27b91-5d0c-49a7-916c-3caaca03c65a)
+
+
+#### 10/09/2024
+* Updated the hackrf's firmware to the latest version (see below).
+
+![image](https://github.com/user-attachments/assets/3df0258a-676c-4353-aa4b-22960b30882c)
+
+* Successfully ran a test retrieval of signal.
+
+![image](https://github.com/user-attachments/assets/11719df5-d507-41d5-aebd-f4f240d24a7b)
 
