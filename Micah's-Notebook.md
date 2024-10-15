@@ -44,6 +44,7 @@ Here, we can provide a link to a word doc, google doc, or record our progress ri
 
 #### 10/14/2024
 * Ran another test to recieve on SDR.
+* Worked on SRS.
 * Finished reviewing GNU Radio Coding Documentation.
 * Will start planning for the next steps such as Python GUI implementation and flowchart designs using GNURadio.
 * Will also start looking at constellation design and continue review in GNURadio Docs.
