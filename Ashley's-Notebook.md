@@ -8,6 +8,10 @@ You can provide a link to a word doc, google doc, or record our progress right o
 * Set up GNU Radio software and worked on creating Jira backlog
 #### 10/03/2024
 * Worked with SDR software to connect SDR to Computer
-
-``#### MM/DD/YYYY`` Is what you can write to make the date appear as above follow it with
-``*`` to add bullet points to what you completed.
+#### 10/13/2024
+* Finished reviewing GNU Radio Coding Documentation.
+#### 10/15/2023
+* Worked on SDR
+* Updated firmware on second SDR
+* Looked at constellation designs
+* Planned for next sprint
