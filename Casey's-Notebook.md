@@ -11,5 +11,7 @@ You can provide a link to a word doc, google doc, or record our progress right o
 #### 10/07/2024
 * Created SDS and SRS documents
 * Created formatting and outline for the documents
+#### 10/15/2024
+* Worked on SRS
 
 
