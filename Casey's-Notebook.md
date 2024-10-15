@@ -11,7 +11,13 @@ You can provide a link to a word doc, google doc, or record our progress right o
 #### 10/07/2024
 * Created SDS and SRS documents
 * Created formatting and outline for the documents
-#### 10/15/2024
+#### 10/13/2024
 * Worked on SRS
+* Finished reviewing GNU Radio Coding Documentation.
+#### 10/15/2023
+* Worked on SDR
+* Updated firmware on second SDR
+* Looked at constellation designs
+* Planned for next sprint
 
 
