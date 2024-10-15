@@ -39,4 +39,13 @@ Here, we can provide a link to a word doc, google doc, or record our progress ri
 
 ![image](https://github.com/user-attachments/assets/29b64a5f-3fba-4cdb-af79-0f3df5653116)
 
+#### 10/10/2024 - 10/13/2024
+* Hurricane
+
+#### 10/14/2024
+* Ran another test to recieve on SDR.
+* Finished reviewing GNU Radio Coding Documentation.
+* Will start planning for the next steps such as Python GUI implementation and flowchart designs using GNURadio.
+* Will also start looking at constellation design and continue review in GNURadio Docs.
+
 
