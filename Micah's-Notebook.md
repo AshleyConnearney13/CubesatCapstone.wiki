@@ -49,10 +49,13 @@ Here, we can provide a link to a word doc, google doc, or record our progress ri
 * Will start planning for the next steps such as Python GUI implementation and flowchart designs using GNURadio.
 * Will also start looking at constellation design and continue review in GNURadio Docs.
 
-#### 10/15/2023
+#### 10/15/2024
 * Worked on SDR
 * Updated firmware on second SDR
 * Looked at constellation designs
 * Planned for next sprint
 
+#### 10/18/2024
+* Continued work on SDR
+* Brainstormed some requirements
 
