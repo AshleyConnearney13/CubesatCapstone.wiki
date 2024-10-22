@@ -19,7 +19,7 @@ You can provide a link to a word doc, google doc, or record our progress right o
 * Updated firmware on second SDR
 * Looked at constellation designs
 * Planned for next sprint
-## 10/22/2024
+#### 10/22/2024
 * Worked on GNU Radio
 * Tested flow graph 
 * Researched how to receive a frequency on the SDR 
