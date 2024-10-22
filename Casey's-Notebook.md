@@ -1,7 +1,5 @@
 # Engineering Notebook
 
-You can provide a link to a word doc, google doc, or record our progress right on this page. (Please change and add link or paste images to Log if you are using other applications/software).
-
 ## Log:
 
 #### 10/01/2024
