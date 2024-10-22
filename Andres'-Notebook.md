@@ -49,3 +49,5 @@ Testing of the filter and mixer.
 10/22/2024, Semester 1, Sprint 3
 
 * I found a good LO amplifier and we added it to the main schematic.
+![image](https://github.com/user-attachments/assets/9a03b9d5-2144-4533-911b-a3d3863d038e)
+
