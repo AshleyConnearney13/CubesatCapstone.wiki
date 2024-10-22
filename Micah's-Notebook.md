@@ -59,7 +59,7 @@ Here, we can provide a link to a word doc, google doc, or record our progress ri
 * Continued work on SDR
 * Brainstormed some requirements
 
-## 10/22/2024
+#### 10/22/2024
 * Worked on GNU Radio
 * Tested flow graph 
 * Researched how to receive a frequency on the SDR 
