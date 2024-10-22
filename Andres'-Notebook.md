@@ -5,16 +5,18 @@ Today I worked on finding RF surface mount bandpass filter for the 24.2 GHz and 
 ![image](https://github.com/user-attachments/assets/2ffcda37-5947-4b5b-a0b4-6762b5ae0b99)
  
 Testing of the filter and mixer.
-
-
+|
+|
+|
 10/04/2024, Semester 1, Sprint 2
 
 Today I worked on finding RF surface mount bandpass filter for the 4.2 GHz frequency.
 
 ([markimicrowave.com](http://markimicrowave.com/))
 (BPGE-252R+_Plus25DegC_Unit1.s2p) 
-
-
+|
+|
+|
 10/10/2024
 
 Decided on filter and tested them.
@@ -27,37 +29,37 @@ Decided on filter and tested them.
 ![image](https://github.com/user-attachments/assets/a2ba6cc5-a342-45f1-aef0-ab052d1b01b0)
 
 4.2 GHz filter
-
-
-
+|
+|
+|
 10/15/2024, Semester 1, Sprint 3
 
 Today we decided as a group on the new backlog items we need to address this sprint.
-
-
-
+|
+|
+|
 10/18/2024, Semester 1, Sprint 3
 
 Today I found 2 amplifiers for the local oscillator.
-
-
-
+|
+|
+|
 10/19/2024, Semester 1, Sprint 3
  
 ![image](https://github.com/user-attachments/assets/959ea9ed-e0e2-4526-889f-41632a89b66f)
 
 Tested a amplifier for the LO, need to research how the input output works with the system.
-
-
-
+|
+|
+|
 10/21/2024, Semester 1, Sprint 3
 
 Today I worked on adding all the amplifier and filter into one schematic, do I wanting on other people work to complete it.
  
 ![image](https://github.com/user-attachments/assets/b2705e97-8596-4cde-a703-a9ced0681c6e)
-
-
-
+|
+|
+|
 10/22/2024, Semester 1, Sprint 3
 
 I found a good LO amplifier and we added it to the main schematic.
