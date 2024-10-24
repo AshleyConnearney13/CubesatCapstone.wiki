@@ -27,4 +27,6 @@ You can provide a link to a word doc, google doc, or record our progress right o
 #### 10/24/2024
 * Worked with transmitting the SDR
 * familiarize more with pyQT and GNU Radio Companion
+* Successfully received from the SDR 
+* Viewed Frequency and Relative Gain on Fast Fourier Transmitting (FFT) plot
 
