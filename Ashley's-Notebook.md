@@ -8,6 +8,9 @@ You can provide a link to a word doc, google doc, or record our progress right o
 * Set up GNU Radio software and worked on creating Jira backlog
 #### 10/03/2024
 * Worked with SDR software to connect SDR to Computer
+
+{hurricane}
+
 #### 10/13/2024
 * Finished reviewing GNU Radio Coding Documentation.
 #### 10/15/2023
@@ -19,4 +22,9 @@ You can provide a link to a word doc, google doc, or record our progress right o
 * Worked on GNU Radio
 * Tested flow graph 
 * Researched how to receive a frequency on the SDR 
+#### 10/23/2024
+* Met with software members of the group to work on SRS sections
+#### 10/24/2024
+* Worked with transmitting the SDR
+* familiarize more with pyQT and GNU Radio Companion
 
