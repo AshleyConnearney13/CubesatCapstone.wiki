@@ -69,6 +69,7 @@ Here, we can provide a link to a word doc, google doc, or record our progress ri
 
 #### 10/24/2024
 * Worked on transmitting SDR
+* Below is a screenshot of the live feed from retrieval
 ![image](https://github.com/user-attachments/assets/23ad79b5-e9dc-4097-8edb-380c4c1b4abc)
 * Familiarize more with Python QT and GNURadio working with HackRF One SDR.
 
