@@ -64,4 +64,12 @@ Here, we can provide a link to a word doc, google doc, or record our progress ri
 * Tested flow graph 
 * Researched how to receive a frequency on the SDR 
 
+#### 10/23/2024
+* Met with the software members to work on SRS sections
+
+#### 10/24/2024
+* Worked on transmitting SDR
+* Familiarize more with Python QT and GNURadio working with HackRF One SDR.
+
+
 
