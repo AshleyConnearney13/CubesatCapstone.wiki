@@ -7,7 +7,7 @@
 #### 10/03/2024
 * Worked with SDR software to connect SDR to Computer
 #### 10/07/2024
-* Created SDS and SRS documents
+* Created SDD and SRS documents
 * Created formatting and outline for the documents
 #### 10/13/2024
 * Worked on SRS
@@ -21,5 +21,8 @@
 * Worked on GNU Radio
 * Tested flow graph 
 * Researched how to receive a frequency on the SDR 
-
-
+#### 10/23/2024
+* Worked on documentation SDD and SRS
+#### 10/24/2023
+* Worked on transmitting with SDR 
+* Worked with PyQT and GNU radio
