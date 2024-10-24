@@ -51,4 +51,9 @@ Testing of the filter and mixer.
 * I found a good LO amplifier and we added it to the main schematic.
 ![image](https://github.com/user-attachments/assets/10259aea-9f73-4de2-99f7-d3bcd58e0d2c)
 
+10/24/2024, Semester 1, Sprint 3 
+
+* We found the DC-DC switching regulator 5V/2A
+
+<img width="508" alt="image" src="https://github.com/user-attachments/assets/3e05e7bb-4577-449b-b51d-0df7ceea44af">
 
