@@ -26,3 +26,4 @@
 #### 10/24/2023
 * Worked on transmitting with SDR 
 * Worked with PyQT and GNU radio
+![image](https://github.com/user-attachments/assets/6597c467-1363-49c6-b77f-a87d59bb35ef)
