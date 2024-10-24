@@ -30,3 +30,4 @@ You can provide a link to a word doc, google doc, or record our progress right o
 * Successfully received from the SDR 
 * Viewed Frequency and Relative Gain on Fast Fourier Transmitting (FFT) plot
 
+![image](https://github.com/user-attachments/assets/f22a179f-e313-4612-9465-072eb1700eb2)
