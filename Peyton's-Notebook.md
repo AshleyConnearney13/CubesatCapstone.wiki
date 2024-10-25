@@ -36,7 +36,6 @@ Here, we can provide a link to a word doc, google doc, or record our progress ri
 *   The simulated results showed 30 dB of gain: the s-parameters plot shows the result of the circuit being -26 dB at the desired 24.2 GHz with the initial attenuation being -50 dBm
 
 *   I added the selected part to our components list or budget analysis
-add picture 
 
 ![image](https://github.com/user-attachments/assets/650da95c-24dd-4ad5-b64d-0a6f46f13368)
 
@@ -54,7 +53,10 @@ add picture
 
 *   It was simple selection when choosing the voltage regulator due to the minimal physical specifications
 
-*   Andres and I found a reliable voltage regulator and added the part to the component list
+*   Andres and I found a reliable voltage regulator (highlighted in the figure below) and added the part to the component list
 
 *   On discord I sent the a file of the new version of the systematic design (which encompassed my implementation of the LNA)
+
+![image](https://github.com/user-attachments/assets/c4496086-b37b-42cc-b32d-d748030162be)
+
 
