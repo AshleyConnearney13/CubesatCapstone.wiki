@@ -24,16 +24,22 @@ Here, we can provide a link to a word doc, google doc, or record our progress ri
 
 *   I spent some time organizing Jira and added notes to tasks for a group members to keep in mind
 
+![image](https://github.com/user-attachments/assets/db996234-2609-40f3-bfdd-0d9851605c0b)
+
+
 #### 10/10/2024 - 10/13/2024
 * Hurricane
 
 #### 10/14/2024
 *   I finalized the selection of the LNA after simulating positive results.
 
-*   The simulated results showed 30dB of gain in the passband at the desired 24.2 GHz
+*   The simulated results showed 30 dB of gain: the s-parameters plot shows the result of the circuit being -26 dB at the desired 24.2 GHz with the initial attenuation being -50 dBm
 
 *   I added the selected part to our components list or budget analysis
 add picture 
+
+![image](https://github.com/user-attachments/assets/650da95c-24dd-4ad5-b64d-0a6f46f13368)
+
 
 #### 10/18/2024
 *   I imported a file from Lucien that encompassed the low level schematic of the downconverter
