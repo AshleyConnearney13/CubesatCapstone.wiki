@@ -31,3 +31,9 @@ You can provide a link to a word doc, google doc, or record our progress right o
 * Viewed Frequency and Relative Gain on Fast Fourier Transmitting (FFT) plot
 
 ![image](https://github.com/user-attachments/assets/f22a179f-e313-4612-9465-072eb1700eb2)
+
+#### 10/25/2024
+* Began use-case diagram
+* Completed context diagram (DFD level 0) and began level 1
+* Began class diagram
+
