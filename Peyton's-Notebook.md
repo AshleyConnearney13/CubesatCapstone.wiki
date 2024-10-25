@@ -20,32 +20,27 @@ Here, we can provide a link to a word doc, google doc, or record our progress ri
 *   I spoke with software teammates about their progress and their future tasks that need to accomplished 
 
 #### 10/05/2024
-*   
-
-#### 10/07/2024
-* 
-
-#### 10/09/2024
-* 
+*   I got stuck simulating, trying to find the most optimal LNA but did not find a selection for the day
+*   I spent some time organizing Jira and added notes to tasks for a group members to keep in mind
 
 #### 10/10/2024 - 10/13/2024
 * Hurricane
 
 #### 10/14/2024
-* 
-
-#### 10/15/2024
-* 
+*   I finalized the selection of the LNA after simulating positive results.
+*   The simulated results showed 30dB of gain in the passband at the desired 24.2 GHz
+*   I added the selected part to our components list or budget analysis
+add picture 
 
 #### 10/18/2024
-* 
-
-#### 10/22/2024
-*  
-
-#### 10/23/2024
-* 
+*   I imported a file from Lucien that encompassed the low level schematic of the downconverter
+*   I resimulated the circuit to make sure it ran well in the new file
+*   After debugging some issues, I was able to successfully implement the LNA into the systematic design
+ 
 
 #### 10/24/2024
-* 
+*   I collaborated with Lucien and Andres about the voltage regulator that we needed for the system
+*   It was simple selection when choosing the voltage regulator due to the minimal physical specifications
+*   Andres and I found a reliable voltage regulator and added the part to the component list
+*   On discord I sent the a file of the new version of the systematic design (which encompassed my implementation of the LNA)
 
