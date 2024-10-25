@@ -6,70 +6,46 @@ Here, we can provide a link to a word doc, google doc, or record our progress ri
 ## Log
 
 #### 10/03/2024
-* Attempted to connect the HackRF to my computer. Had difficulties trying to get the Linux operating system to recognize it as connected.
-* Installed HackRF tools on the Linux machine.
+*   I researched more about bandpass filters and how we can see the effects of how it filters out harmonics for signals that we don’t want.  
 
+*   I was tasked with selecting a Low Noise Amplifier to amplify the low-power signal received 
+
+*   I am also getting familiar with how mixers work. I am simulating different mixers in Keysight ADS with their unique s-parameters so that I can see the varying types of mixers 
 
 #### 10/04/2024
-* Searched for a method to have Linux system recognize external devices to allow the use of HackRF's tools
-* Reviewed coding standard for GNURadio.
+*   I researched LNA’s from various sites to choose the most optimal design for simulating 
+
+*   I was assigned multiple tasks for this sprint which will be challenging to complete as I have never worked with some of the hardware components mentioned in the tasks 
+
+*   I spoke with software teammates about their progress and their future tasks that need to accomplished 
 
 #### 10/05/2024
-* Created the Engineering Notebook pages for team members.
-* Continued research on Linux issue: [Found possible solution](https://askubuntu.com/questions/285539/detect-and-mount-devices#:~:text=sudo%20lsusb%20will%20tell%20you%20what%20USB%20devices%20Linux%20detects.)
+* 
 
 #### 10/07/2024
-* Worked on SRS to move requirements to the document and reviewed the current list of requirements.
-* Continued work on getting connection from System to Linux.
-* Was able to get the hackrf to be recognized on Linux system.
-
-![image](https://github.com/user-attachments/assets/d2b27b91-5d0c-49a7-916c-3caaca03c65a)
-
+* 
 
 #### 10/09/2024
-* Updated the hackrf's firmware to the latest version (see below).
-
-![image](https://github.com/user-attachments/assets/3df0258a-676c-4353-aa4b-22960b30882c)
-
-* Successfully ran a test retrieval of signal.
-
-![image](https://github.com/user-attachments/assets/11719df5-d507-41d5-aebd-f4f240d24a7b)
-
-* Installed dependencies like Volk to allow gnuRadio to work on Linux.
-
-![image](https://github.com/user-attachments/assets/29b64a5f-3fba-4cdb-af79-0f3df5653116)
+* 
 
 #### 10/10/2024 - 10/13/2024
 * Hurricane
 
 #### 10/14/2024
-* Ran another test to recieve on SDR.
-* Worked on SRS.
-* Finished reviewing GNU Radio Coding Documentation.
-* Will start planning for the next steps such as Python GUI implementation and flowchart designs using GNURadio.
-* Will also start looking at constellation design and continue review in GNURadio Docs.
+* 
 
 #### 10/15/2024
-* Worked on SDR
-* Updated firmware on second SDR
-* Looked at constellation designs
-* Planned for next sprint
+* 
 
 #### 10/18/2024
-* Continued work on SDR
-* Brainstormed some requirements
+* 
 
 #### 10/22/2024
-* Worked on GNU Radio
-* Tested flow graph 
-* Researched how to receive a frequency on the SDR 
+*  
 
 #### 10/23/2024
-* Met with the software members to work on SRS sections
+* 
 
 #### 10/24/2024
-* Worked on transmitting SDR
-* Below is a screenshot of the live feed from retrieval
-![image](https://github.com/user-attachments/assets/23ad79b5-e9dc-4097-8edb-380c4c1b4abc)
-* Familiarize more with Python QT and GNURadio working with HackRF One SDR.
+* 
 
