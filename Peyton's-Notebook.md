@@ -20,7 +20,7 @@ Here, we can provide a link to a word doc, google doc, or record our progress ri
 *   I spoke with software teammates about their progress and their future tasks that need to accomplished 
 
 #### 10/05/2024
-* 
+*   
 
 #### 10/07/2024
 * 
