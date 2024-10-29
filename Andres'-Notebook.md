@@ -57,3 +57,6 @@ Testing of the filter and mixer.
 
 <img width="508" alt="image" src="https://github.com/user-attachments/assets/3e05e7bb-4577-449b-b51d-0df7ceea44af">
 
+10/29/2024, Semester 1, Sprint 4 
+
+* We finished the SRS and started looking at software to do layouts
