@@ -59,4 +59,10 @@ Here, we can provide a link to a word doc, google doc, or record our progress ri
 
 ![image](https://github.com/user-attachments/assets/c4496086-b37b-42cc-b32d-d748030162be)
 
+#### 10/29/2024
 
+*   I created a student license for Altium where I then proceeded to download it
+
+*   I created a student license for AutoDesk Eagle where I then proceeded to download it 
+
+*   I collaborated with my teammates on finishing the SRS V1 
