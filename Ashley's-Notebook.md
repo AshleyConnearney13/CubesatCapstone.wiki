@@ -37,3 +37,6 @@ You can provide a link to a word doc, google doc, or record our progress right o
 * Completed context diagram (DFD level 0) and began level 1
 * Began class diagram
 
+#### 10/31/2024
+* Worked on flow chart on GNU Radio
+
