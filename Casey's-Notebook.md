@@ -30,3 +30,7 @@
 #### 10/29/2024
 * Worked on SRS
 * Worked with SDR and GNURadio
+#### 10/31/2024
+* Wore cat costume to class
+* Worked on flow chart on GNU Radio
+* Worked on setting up GNU Radio on my computer in addition to Micah's
