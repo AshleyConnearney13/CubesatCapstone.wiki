@@ -73,5 +73,9 @@ Here, we can provide a link to a word doc, google doc, or record our progress ri
 ![image](https://github.com/user-attachments/assets/23ad79b5-e9dc-4097-8edb-380c4c1b4abc)
 * Familiarize more with Python QT and GNURadio working with HackRF One SDR.
 
+#### 10/31/2024
+* Wore clown costume to class
+* Worked on flow chart on GNU Radio
+
 
 
