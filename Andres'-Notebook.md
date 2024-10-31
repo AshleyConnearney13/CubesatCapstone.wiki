@@ -61,3 +61,7 @@ Testing of the filter and mixer.
 10/29/2024, Semester 1, Sprint 4 
 
 * We finished the SRS and started looking at software to do layouts
+
+10/30/2024, Semester 1, Sprint 4 
+
+* Started Learning about Layouts in ADS
