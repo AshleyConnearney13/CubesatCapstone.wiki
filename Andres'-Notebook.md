@@ -65,3 +65,16 @@ Testing of the filter and mixer.
 10/30/2024, Semester 1, Sprint 4 
 
 * Started Learning about Layouts in ADS
+
+11/01/2024, Semester 1, Sprint 4 
+
+* Finished all the components Layouts in ADS
+
+<img width="320" alt="image" src="https://github.com/user-attachments/assets/9d371434-d6a5-44bf-9a4f-9faa4116ca3a">
+
+<img width="430" alt="image" src="https://github.com/user-attachments/assets/3813f2f8-52ed-4af2-b0e8-e09206930656">
+
+<img width="323" alt="image" src="https://github.com/user-attachments/assets/a0f8e39c-d5a7-438b-9d54-ddbbce20660b">
+
+<img width="344" alt="image" src="https://github.com/user-attachments/assets/d0dc9c24-346d-41c0-a1bc-fee678d7d8bb">
+
