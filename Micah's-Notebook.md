@@ -69,13 +69,19 @@ Here, we can provide a link to a word doc, google doc, or record our progress ri
 
 #### 10/24/2024
 * Worked on transmitting SDR
-* Below is a screenshot of the live feed from retrieval
+* Below is a screenshot of the live feed from the retrieval
 ![image](https://github.com/user-attachments/assets/23ad79b5-e9dc-4097-8edb-380c4c1b4abc)
 * Familiarize more with Python QT and GNURadio working with HackRF One SDR.
 
+#### 10/29/2024
+* Got a better idea of how to get the x-axis to expand its range (zooming in and out).
+
 #### 10/31/2024
-* Wore clown costume to class
 * Worked on flow chart on GNU Radio
+* Reviewed the [Video](https://www.youtube.com/watch?v=QpkdgfreotA) to better understand building transmitting flowcharts.
+* Assisted in the installation of tools on the second computer.
 
-
+#### 11/2/2024
+* Continued work on SDS Version 1. (Check Revision history for specifics)
+* Continued SDR & Flowgraph development work to allow for transmissions from HackRFs through GNURadio. (Will provide images here)
 
