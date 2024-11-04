@@ -78,3 +78,6 @@ Testing of the filter and mixer.
 
 <img width="344" alt="image" src="https://github.com/user-attachments/assets/d0dc9c24-346d-41c0-a1bc-fee678d7d8bb">
 
+11/03/2024, Semester 1, Sprint 4 
+
+* Worked on the presentation and SDS
