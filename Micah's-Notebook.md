@@ -98,6 +98,7 @@ This is the GUI interface of what is being transmitted. I used a simple flowgrap
 
 ![image](https://github.com/user-attachments/assets/a7bc9296-f60a-4ca0-899c-b16a07599c17)
 * Continued to refine knowledge of building flowcharts in GNU Radio and debugged issues.
+* Reading up on Docs for [BPSK](https://wiki.gnuradio.org/index.php?title=Simulation_example:_BPSK_Demodulation) and [QPSK mod and demod](https://wiki.gnuradio.org/index.php?title=QPSK_Mod_and_Demod). May need their example flowcharts?
 
 
 
