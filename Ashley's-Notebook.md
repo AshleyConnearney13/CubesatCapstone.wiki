@@ -40,3 +40,9 @@ You can provide a link to a word doc, google doc, or record our progress right o
 #### 10/31/2024
 * Worked on flow chart on GNU Radio
 
+
+
+#### 11/5/2024
+* Worked on SDS Document
+* Practiced transmitting random 24-bit sequences on SDR through GNU Radio
+* Make decisions about GUI 
