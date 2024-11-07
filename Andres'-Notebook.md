@@ -81,3 +81,9 @@ Testing of the filter and mixer.
 11/03/2024, Semester 1, Sprint 4 
 
 * Worked on the presentation and SDS
+
+11/06/2024, Semester 1, Sprint 4 
+
+* Made a new Layout for the LNA AMP and worked on the presentation
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/e545b340-a8a8-44ce-be50-1dcec740fd5c">
