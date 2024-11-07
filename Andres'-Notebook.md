@@ -87,3 +87,4 @@ Testing of the filter and mixer.
 * Made a new Layout for the LNA AMP and worked on the presentation
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/e545b340-a8a8-44ce-be50-1dcec740fd5c">
+<img width="215" alt="image" src="https://github.com/user-attachments/assets/ebe170d0-c966-4b90-acdd-9fb761f0ce9c">
