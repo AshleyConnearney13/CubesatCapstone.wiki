@@ -100,6 +100,14 @@ This is the GUI interface of what is being transmitted. I used a simple flowgrap
 * Continued to refine knowledge of building flowcharts in GNU Radio and debugged issues.
 * Reading up on Docs for [BPSK](https://wiki.gnuradio.org/index.php?title=Simulation_example:_BPSK_Demodulation) and [QPSK mod and demod](https://wiki.gnuradio.org/index.php?title=QPSK_Mod_and_Demod). May need their example flowcharts?
 
+#### 11/6/2024
+* Continued work on SDD. Created the following diagrams:
+![image](https://github.com/user-attachments/assets/065f3e27-adc1-4a3f-afb5-5c93dd388750)
+![image](https://github.com/user-attachments/assets/949beccd-aa67-4ab0-9822-8b7ea94b0797)
+![image](https://github.com/user-attachments/assets/36373f31-ceff-4925-b44d-edfd5dfb16f4)
+
+#### 11/5/2024
+* As per the solution, we are attempting to send at the desired of 4.2GHz
 
 
 
