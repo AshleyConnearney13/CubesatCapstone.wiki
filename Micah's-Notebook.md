@@ -111,7 +111,23 @@ This is the GUI interface of what is being transmitted. I used a simple flowgrap
 ![image](https://github.com/user-attachments/assets/dabff465-8aec-4e16-a4e9-0386cc6ba171)
 * Must be continued in testing as output is not as expected currently.
 
+#### 11/7/2024
+* Presentation
 
+#### 11/8/2024
+*Updated the diagrams in the SDD.
+
+#### 11/9/2024
+* Downloaded reference for [QPSK constellation](https://wiki.gnuradio.org/images/7/7d/Qpsk_stage1.grc) and ran with desired variables.
+* Below are screenshots and GIFs of it.
+
+![ConstellationHackRF](https://github.com/user-attachments/assets/45d1c11b-f4ff-499c-a0da-6b6150ed17bb)
+
+![image](https://github.com/user-attachments/assets/81084c92-92b1-42af-a327-4b9be289e4b5)
+
+![image](https://github.com/user-attachments/assets/9c37a48a-f552-4730-8a7e-7d5cf7758b62)
+
+* This flowchart needs some debugging though. Will continue on that as there are various issues with it.
 
 
 
