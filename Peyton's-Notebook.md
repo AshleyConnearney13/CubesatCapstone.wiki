@@ -66,3 +66,24 @@ Here, we can provide a link to a word doc, google doc, or record our progress ri
 *   I created a student license for AutoDesk Eagle where I then proceeded to download it 
 
 *   I collaborated with my teammates on finishing the SRS V1 
+
+#### 11/05/2024
+
+*   I reached out to stakeholder to order parts
+
+
+*   Collaborated with teammates to make sure the software and hardware team are on the same page
+
+
+#### 11/08/2024 - 11/11/2024
+
+Veterans Day and Career Fair
+
+#### 11/14/2024
+
+*   I added backlog items to Sprint 5 & 6 in Jira
+
+![image](https://github.com/user-attachments/assets/bcc1c91d-3e5a-484f-b069-9472b2ed7952)
+
+*   Started working on the poster for the project
+
