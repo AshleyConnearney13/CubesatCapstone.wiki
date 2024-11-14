@@ -88,3 +88,15 @@ Testing of the filter and mixer.
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/e545b340-a8a8-44ce-be50-1dcec740fd5c">
 <img width="425" alt="image" src="https://github.com/user-attachments/assets/eb7a6daf-c24c-4842-bb04-28a31abccdfd">
+
+11/10/2024, Semester 1, Sprint 4 
+
+* Fix layout, size, units, connections, and layers
+
+11/12/2024, Semester 1, Sprint 4 
+
+* Finished layout implementation
+
+11/14/2024, Semester 1, Sprint 5 
+
+* add Jira and start to modify the layout for the PCB
