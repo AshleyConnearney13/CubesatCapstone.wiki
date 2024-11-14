@@ -100,4 +100,4 @@ Testing of the filter and mixer.
 
 11/14/2024, Semester 1, Sprint 5 
 
-* add Jira and start to modify the layout for the PCB
+* add Jira and start to modify the layout for the PCB manufacturing
