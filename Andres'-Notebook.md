@@ -96,6 +96,7 @@ Testing of the filter and mixer.
 11/12/2024, Semester 1, Sprint 4 
 
 * Finished layout implementation
+<img width="304" alt="image" src="https://github.com/user-attachments/assets/cf8e4644-145c-46e6-879f-db79adc4710f">
 
 11/14/2024, Semester 1, Sprint 5 
 
