@@ -159,6 +159,9 @@ This is the GUI interface of what is being transmitted. I used a simple flowgrap
 ![image](https://github.com/user-attachments/assets/6055d5ec-7e3d-452a-b017-a3cadbc924ed)
 ![image](https://github.com/user-attachments/assets/4bda37f5-95b1-4ed1-9d7e-974228228312)
 
+* A file source containing the HackRF transmission may be needed. Here I attached a small generation flow chart to create the data file to be attached to the other flow charts.
+![image](https://github.com/user-attachments/assets/ec8e74af-1b82-4da5-a735-005aacfd0b0f)
+
 
 
 
