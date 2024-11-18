@@ -129,5 +129,38 @@ This is the GUI interface of what is being transmitted. I used a simple flowgrap
 
 * This flowchart needs some debugging though. Will continue on that as there are various issues with it.
 
+#### 11/12/2024
+* Continued research and work on tranmissions. (Same from 11/9/2024)
+* Discussed the next steps with members such as [DQPSK](https://www.ti.com/lit/an/spra341/spra341.pdf)
+* Might not be necessary if data stays the same through transmission.
+
+#### 11/13/2024
+
+* Did some viewing and research on [Costas Loop](https://wiki.gnuradio.org/index.php?title=Costas_Loop)
+
+#### 11/14/2024
+
+* Learned about [Band Pass Filter](https://wiki.gnuradio.org/index.php/Band_Pass_Filter)
+* We will have to ensure that the sources are retrieving the correct signals without loss of data or noise.
+* This can be simulated through the GNU Radio blocks.
+
+#### 11/16/2024
+
+* Added software points to poster
+
+#### 11/17/2024
+* The screenshots below represent the progress toward retrieval of QPSK signals on HackRF.
+* The constellation is using a virtual source, therefore, it is not an accurate depiction of the two SDR's communicating.
+* I will have to continue to figure out how to configure them to communicate.
+* However, it is a step in the right direction to view the constellations live.
+
+![Untitled video - Made with Clipchamp](https://github.com/user-attachments/assets/9264ef84-dc81-485f-937e-17b1a7962f00)
+![image](https://github.com/user-attachments/assets/f4b28fc6-aa93-40b1-aeea-1bcc79e67ac4)
+![image](https://github.com/user-attachments/assets/6055d5ec-7e3d-452a-b017-a3cadbc924ed)
+![image](https://github.com/user-attachments/assets/4bda37f5-95b1-4ed1-9d7e-974228228312)
+
+
+
+
 
 
