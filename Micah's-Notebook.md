@@ -157,6 +157,8 @@ This is the GUI interface of what is being transmitted. I used a simple flowgrap
 ![Untitled video - Made with Clipchamp](https://github.com/user-attachments/assets/9264ef84-dc81-485f-937e-17b1a7962f00)
 ![image](https://github.com/user-attachments/assets/f4b28fc6-aa93-40b1-aeea-1bcc79e67ac4)
 ![image](https://github.com/user-attachments/assets/6055d5ec-7e3d-452a-b017-a3cadbc924ed)
+^Flowchart from GNURadio Wiki page. Will need to be modified to fit our needs like the transmission.
+
 ![image](https://github.com/user-attachments/assets/4bda37f5-95b1-4ed1-9d7e-974228228312)
 
 * A file source containing the HackRF transmission may be needed. Here I attached a small generation flow chart to create the data file to be attached to the other flow charts.
