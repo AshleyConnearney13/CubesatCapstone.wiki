@@ -80,6 +80,7 @@ Here, we can provide a link to a word doc, google doc, or record our progress ri
 * Worked on flow chart on GNU Radio
 * Reviewed the [Video](https://www.youtube.com/watch?v=QpkdgfreotA) to better understand building transmitting flowcharts.
 * Assisted in the installation of tools on the second computer.
+* Wore clown costume to class
 
 #### 11/2/2024
 * Continued work on SDD Version 1. (Check Revision history for specifics)
