@@ -39,10 +39,19 @@ You can provide a link to a word doc, google doc, or record our progress right o
 
 #### 10/31/2024
 * Worked on flow chart on GNU Radio
-
-
-
 #### 11/5/2024
 * Worked on SDS Document
 * Practiced transmitting random 24-bit sequences on SDR through GNU Radio
 * Make decisions about GUI 
+#### 11/06/2024
+* Investigating BPSK
+#### 11/07/2024
+* Presentation 
+#### 11/12/2024
+* Ran QPSK constellation
+* Worked on transmission
+#### 11/14/2024
+* Talked about band pass filter to ensure that the sources receive the correct signals without loss of data or noise
+#### 11/19/2024
+* Created a to do list for the SDD
+* Added to assigned sections of the SDD
