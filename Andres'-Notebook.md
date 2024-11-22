@@ -105,3 +105,11 @@ Testing of the filter and mixer.
 11/19/2024, Semester 1, Sprint 5 
 
 * worked on the SDD
+
+11/20/2024, Semester 1, Sprint 5 
+
+* worked on the SDD
+
+11/21/2024, Semester 1, Sprint 5 
+
+* finished the SDD
