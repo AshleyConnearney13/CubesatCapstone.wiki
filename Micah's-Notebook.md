@@ -165,6 +165,33 @@ This is the GUI interface of what is being transmitted. I used a simple flowgrap
 * A file source containing the HackRF transmission may be needed. Here I attached a small generation flow chart to create the data file to be attached to the other flow charts.
 ![image](https://github.com/user-attachments/assets/ec8e74af-1b82-4da5-a735-005aacfd0b0f)
 
+#### 11/18/2024
+* Continued research for QPSK and SDD V1 information (Basically same as above).
+
+#### 11/19/2024
+* Continued SDD work and prepared more screenshots and diagram modifications. 
+* Modified some of the diagrams such as the system architecture diagram to fit the Poster.
+* Updated the GitHub page to include the new documents and workflow sections.
+
+#### 11/21/2024
+* Applied finishing touches for V1 SDD. This included adding a more in-depth analysis of the block used in GNU-Radio
+* Cleaned up some of sectioning such as the table of contents, sections 4 & 5 of the software sections.
+
+#### 11/22/2024
+*Updated Jira for software items.
+ 
+#### 11/24/2024
+* Reviewed SRS feedback and determined what needs to be fixed.
+* The sections of the SRS that I specifically need to be addressed are:
+  * Revisit Section 3 in its entirety.
+  * Flesh out 4.1 and 4.4 (update 4.3 and 4.5)
+  * Update section 2.5 to include Ubuntu Linux version, GNU Radio version, HackRF firmware version.
+* Fun part!
+  * After further consultation of the Documentation regarding [QPSK](https://wiki.gnuradio.org/index.php?title=QPSK_Mod_and_Demod) stage 6 is quite interesting.
+  * This step includes retrieving as I was doing previously, but it involves decoding the signal which is necessary to ensure the correct data is being received. 
+  * Quote from the docs- "The flowgraph uses the [Differential Decoder](https://wiki.gnuradio.org/index.php?title=Differential_Decoder) to translate the differential coded symbols back to their original symbols due to the phase transitions, not the absolute phase itself. But even out of here, our symbols are not exactly right. This is the hardest part about demodulation."
+  * Luckily, the author did provide a solution to the symbol mismatch and discusses how to synchronize them.
+  * Following his format for the flowchart, I will have to modify it in a way that the HackRF is the one receiving the signal and not a virtual source. 
 
 
 
