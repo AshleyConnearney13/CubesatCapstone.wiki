@@ -191,7 +191,19 @@ This is the GUI interface of what is being transmitted. I used a simple flowgrap
   * This step includes retrieving as I was doing previously, but it involves decoding the signal which is necessary to ensure the correct data is being received. 
   * Quote from the docs- "The flowgraph uses the [Differential Decoder](https://wiki.gnuradio.org/index.php?title=Differential_Decoder) to translate the differential coded symbols back to their original symbols due to the phase transitions, not the absolute phase itself. But even out of here, our symbols are not exactly right. This is the hardest part about demodulation."
   * Luckily, the author did provide a solution to the symbol mismatch and discusses how to synchronize them.
-  * Following his format for the flowchart, I will have to modify it in a way that the HackRF is the one receiving the signal and not a virtual source. 
+  * Following his format for the flowchart, I will have to modify it in a way that the HackRF is the one receiving the signal and not a virtual source.
+
+![image](https://github.com/user-attachments/assets/f2562e68-b396-4c67-8ae2-6b4d765f2b5e)
+ * So far, it looks like we got retrieval on the HackRF! However, now that it is connected to the free space instead of the virtual signal, we need to see if it can connect to the other HackRF once transmitting.
+![image](https://github.com/user-attachments/assets/051407c0-275a-4f54-9cab-b18643abfd1c)
+ * Another screenshot of this in action! Clearly not working, but we shall see when the two communicate with each other.
+ * Retrieve
+![image](https://github.com/user-attachments/assets/2caaa24d-60e1-4a59-8bbb-d72b8f7cc597)
+
+ * Transmit
+
+![image](https://github.com/user-attachments/assets/0ddf57af-54d0-4f4d-bb64-abffed1c1f1c)
+
 
 
 
