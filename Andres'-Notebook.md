@@ -113,3 +113,11 @@ Testing of the filter and mixer.
 11/21/2024, Semester 1, Sprint 5 
 
 * finished the SDD
+
+11/26/2024, Semester 1, Sprint 5
+
+* finished the SRS v2
+
+12/03/2024, Semester 1, Sprint 6
+
+* 
