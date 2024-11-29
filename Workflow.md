@@ -29,4 +29,5 @@ Sprint 3 Burndown:
 Sprint 4 Burndown:
 ![image](https://github.com/user-attachments/assets/8aa9934c-c7ce-48fb-8da8-44b7720fb2ab)
 
-Sprint 5: In progress.
+Sprint 5:
+![image](https://github.com/user-attachments/assets/8a0612ef-92ec-490f-9c3d-e3ef925afc9a)
