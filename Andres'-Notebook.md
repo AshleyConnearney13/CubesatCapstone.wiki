@@ -118,6 +118,10 @@ Testing of the filter and mixer.
 
 * finished the SRS v2
 
+11/29/2024, Semester 1, Sprint 6
+
+* Started working on the STP (System Test Plan)
+
 12/03/2024, Semester 1, Sprint 6
 
 * 
