@@ -87,4 +87,33 @@ Veterans Day and Career Fair
 
 *   Started working on the poster for the project
 
-#### 11//2024
+#### 11/18/2024
+
+*   I worked on organizing the poster that is due 11/21/24
+
+*   I added figures for good visuals on the poster 
+
+*   Made sure the agile scrum check would be good by organizing tasks
+
+#### 11/21/2024
+
+*   I added the finishing touches to the poster to look visually appealing with all the necessary content
+
+*   I turned in the Poster V1 today
+
+*   I worked on two sections of the SDD 
+
+ 
+#### 11/26/2024
+
+*   I worked on touching up revisions for the Poster V2
+
+*   I altered sections on the SRS V2 as well as added document definitions
+
+*   I submitted the final versions of the poster
+
+#### 11/27/2024 - 12/01/2024
+
+*   thanksgiving break
+
+#### 12/0/2024
