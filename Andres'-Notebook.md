@@ -122,6 +122,10 @@ Testing of the filter and mixer.
 
 * Started working on the STP (System Test Plan)
 
+12/02/2024, Semester 1, Sprint 6
+
+* Did my part for the 10 minute video
+
 12/03/2024, Semester 1, Sprint 6
 
 * 
