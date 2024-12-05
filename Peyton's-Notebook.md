@@ -116,4 +116,6 @@ Veterans Day and Career Fair
 
 *   thanksgiving break
 
-#### 12/0/2024
+#### 12/05/2024
+
+*   Presented poster
