@@ -55,3 +55,13 @@ You can provide a link to a word doc, google doc, or record our progress right o
 #### 11/19/2024
 * Created a to do list for the SDD
 * Added to assigned sections of the SDD
+#### 11/21/2024
+* Finished up SDD 
+#### 11/26/2024
+* Fixed SRS based on feedback
+#### 12/3/2024
+* Recorded my portion of the video 
+#### 12/4/2024
+* Started and finished test plan
+#### 12/5/2024
+* Presented to WIDE lab and in LB Atrium, worked on receiving side of SDR. Edited test plan. 
