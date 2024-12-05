@@ -205,7 +205,14 @@ This is the GUI interface of what is being transmitted. I used a simple flowgrap
 ![image](https://github.com/user-attachments/assets/0ddf57af-54d0-4f4d-bb64-abffed1c1f1c)
 
 
-
+#### 11/26/2024
+* Fixed SRS based on feedback
+#### 12/3/2024
+* Recorded my portion of the video 
+#### 12/4/2024
+* Started and finished test plan
+#### 12/5/2024
+* Presented to WIDE lab and in LB Atrium
 
 
 
