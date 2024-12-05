@@ -124,8 +124,12 @@ Testing of the filter and mixer.
 
 12/02/2024, Semester 1, Sprint 6
 
-* Did my part for the 10 minute video
+* Did my part for the 10-minute video
 
 12/04/2024, Semester 1, Sprint 6
 
-* Worked on the STP, made 3 tests for the hardware side and completed other empty segments
+* Worked on the STP, made 3 tests for the hardware side, and completed other empty segments
+
+12/05/2024, Semester 1, Sprint 6
+
+* Presentations Poster
