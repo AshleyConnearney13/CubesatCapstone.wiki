@@ -133,3 +133,7 @@ Testing of the filter and mixer.
 12/05/2024, Semester 1, Sprint 6
 
 * Presentations Poster
+
+01/14/2025, Semester 2, Sprint 1
+
+* DXF of the schematic
