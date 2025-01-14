@@ -213,6 +213,9 @@ This is the GUI interface of what is being transmitted. I used a simple flowgrap
 * Started and finished test plan
 #### 12/5/2024
 * Presented to WIDE lab and in LB Atrium
-
-
+#### 1/09/2025
+* Went over new SRS section
+#### 1/14/2025
+* Worked on receiving on SDR2
+* Worked on new SRS Section
 
