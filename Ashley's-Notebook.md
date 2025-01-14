@@ -64,4 +64,12 @@ You can provide a link to a word doc, google doc, or record our progress right o
 #### 12/4/2024
 * Started and finished test plan
 #### 12/5/2024
-* Presented to WIDE lab and in LB Atrium, worked on receiving side of SDR. Edited test plan. 
+* Presented to WIDE lab and in LB Atrium, worked on the receiving side of SDR. Edited test plan. 
+#### 12/8/2024 - 1/8/2025
+* Winter break
+#### 1/9/2025
+* Met in IC and added to sprint 1 backlog/began sprint
+#### 1/14/2025
+* Worked on SRS section 8.1 - 8.5 
+* Researched converting video to bitstream readable for SDRs
+* Planned receiving for SDR test for this Thursday 
