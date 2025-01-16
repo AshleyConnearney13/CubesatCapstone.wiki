@@ -230,4 +230,5 @@ This is the GUI interface of what is being transmitted. I used a simple flowgrap
 ** This provides some context to what can be done for decoding video from a drone.
 * [Source 2](https://www.youtube.com/watch?v=z8DMFo4atnM) 
 ** Good video giving insight into how video data can be transmitted by either ATSC (Digital Video) or NTSC (Analog Video)
+** It is likely that we will need to do the Live ATSC broadcast as seen in part 4 of the video.
 
