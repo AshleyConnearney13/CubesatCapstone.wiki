@@ -207,15 +207,27 @@ This is the GUI interface of what is being transmitted. I used a simple flowgrap
 
 #### 11/26/2024
 * Fixed SRS based on feedback
+
 #### 12/3/2024
 * Recorded my portion of the video 
+
 #### 12/4/2024
 * Started and finished test plan
+
 #### 12/5/2024
 * Presented to WIDE lab and in LB Atrium
+
 #### 1/09/2025
 * Went over new SRS section
+
 #### 1/14/2025
-* Worked on receiving on SDR2
-* Worked on new SRS Section
+* Worked on receiving on SDR2's Flowchart.
+* Worked on new SRS Section Public Safety.
+
+#### 1/15/2025
+* Found some sites that suggest what can be done for decoding video through the SDRs
+* [Source 1](https://www.rtl-sdr.com/decoding-5ghz-ntsc-video-from-drones-with-a-hackrf-dragonos-and-sigdigger/)
+** This provides some context to what can be done for decoding video from a drone.
+* [Source 2](https://www.youtube.com/watch?v=z8DMFo4atnM) 
+** Good video giving insight into how video data can be transmitted by either ATSC (Digital Video) or NTSC (Analog Video)
 
