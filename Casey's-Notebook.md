@@ -65,3 +65,8 @@
 #### 1/14/2025
 * Worked on receiving on SDR2
 * Worked on new SRS Section
+#### 1/16/2024
+* Finished up SRS
+#### 1/21/2024
+* Tested sending and receiving on SDRs 
+* Revised flowcharts on GNU Radio
