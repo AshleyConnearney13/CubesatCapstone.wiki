@@ -73,3 +73,11 @@ You can provide a link to a word doc, google doc, or record our progress right o
 * Worked on SRS section 8.1 - 8.5 
 * Researched converting video to bitstream readable for SDRs
 * Planned receiving for SDR test for this Thursday 
+#### 1/16/2025
+* Finished SRS sections
+* Researched webcam transmission with SDRs
+* Prepared to receive on SDR
+#### 1/21/2025
+* Connected both SDRs
+* Corrected receiving flowchart on the second computer
+* Researched video transmission with correct bitstream rate
