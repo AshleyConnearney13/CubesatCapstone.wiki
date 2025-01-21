@@ -137,3 +137,11 @@ Testing of the filter and mixer.
 01/14/2025, Semester 2, Sprint 1
 
 * DXF of the schematic
+
+01/16/2025, Semester 2, Sprint 1
+
+* Anechoic chamber setup 
+
+01/21/2025, Semester 2, Sprint 1
+
+* Putting the layout in Kicad
