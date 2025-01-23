@@ -81,3 +81,5 @@ You can provide a link to a word doc, google doc, or record our progress right o
 * Connected both SDRs
 * Corrected receiving flowchart on the second computer
 * Researched video transmission with correct bitstream rate
+#### 1/23/25
+* Troubleshooting receiving SDR flowchart with Costas loop 
