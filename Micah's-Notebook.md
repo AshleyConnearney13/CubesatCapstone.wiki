@@ -232,6 +232,17 @@ This is the GUI interface of what is being transmitted. I used a simple flowgrap
 ** Good video giving insight into how video data can be transmitted by either ATSC (Digital Video) or NTSC (Analog Video)
 ** It is likely that we will need to do the Live ATSC broadcast as seen in part 4 of the video.
 
-#### 1/21/2024
+#### 1/21/2025
 * Tested sending and receiving on SDRs 
 * Revised flowcharts on GNU Radio
+
+#### 1/26/2025
+* Attempting to revise the receiving flowchart as there are some issues.
+* When testing, we encountered an issue where the SDRs were drifting to one corner of the unit circle (was seemingly random.
+* To hopefully fix this issue, I believe that the loop bandwidth should be modified. It is currently at 62.8m (default from documentation). Therefore, the correction should be to increase this number to about 100m 200m or further until we get a better signal.
+* When applying this change, I should modify both the Symbol Sync and Costas Loop's loop Bandwidth. Perhaps I can make it a GUI slider? Will see how simple that is to implement. 
+* Another thing to check could be the frequency offset between the HackRFs.
+* LO Stability could be another factor causing the issue. An external clock could be used to synchronize the HackRFs.
+* RX and TX gains should also be verified on the HackRFs to make sure if the signals are strong enough to recover. 
+* Screenshot of modified flowchart before testing on Tuesday:
+![image](https://github.com/user-attachments/assets/4e94605e-e7d0-4d45-b952-82836ae3c8ea)
