@@ -247,3 +247,5 @@ This is the GUI interface of what is being transmitted. I used a simple flowgrap
 * Screenshot of modified flowchart before testing on Tuesday:
 ![image](https://github.com/user-attachments/assets/4e94605e-e7d0-4d45-b952-82836ae3c8ea)
 
+#### 1/27/2025
+* Good reference for when using GStreamer to transmit video. [Link](https://www.youtube.com/watch?v=tv1Mm7q_GlE&ab_channel=PyramidTech)
