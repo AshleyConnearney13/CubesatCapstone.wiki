@@ -70,3 +70,7 @@
 #### 1/21/2024
 * Tested sending and receiving on SDRs 
 * Revised flowcharts on GNU Radio
+#### 1/28/2025
+* Worked on SDR receiving flow chart
+* Updated SDR 
+* Make requirements for video transmission
