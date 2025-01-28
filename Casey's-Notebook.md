@@ -70,6 +70,8 @@
 #### 1/21/2024
 * Tested sending and receiving on SDRs 
 * Revised flowcharts on GNU Radio
+#### 1/23/25
+* Troubleshooting receiving SDR flowchart with Costas loop 
 #### 1/28/2025
 * Worked on SDR receiving flow chart
 * Updated SDR 
