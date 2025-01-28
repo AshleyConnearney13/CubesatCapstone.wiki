@@ -249,3 +249,8 @@ This is the GUI interface of what is being transmitted. I used a simple flowgrap
 
 #### 1/27/2025
 * Good reference for when using GStreamer to transmit video. [Link](https://www.youtube.com/watch?v=tv1Mm7q_GlE&ab_channel=PyramidTech)
+
+#### 1/28/2025
+* Worked on SDR receiving flow chart
+* Updated SDR 
+* Make requirements for video transmission
