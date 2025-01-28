@@ -145,3 +145,7 @@ Testing of the filter and mixer.
 01/21/2025, Semester 2, Sprint 1
 
 * Putting the layout in Kicad
+
+01/28/2025, Semester 2, Sprint 2
+
+* Finalizing the SRS
