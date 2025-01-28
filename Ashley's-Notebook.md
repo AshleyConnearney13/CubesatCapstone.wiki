@@ -83,3 +83,7 @@ You can provide a link to a word doc, google doc, or record our progress right o
 * Researched video transmission with correct bitstream rate
 #### 1/23/25
 * Troubleshooting receiving SDR flowchart with Costas loop 
+#### 1/28/2025
+* Worked on SDR receiving flow chart
+* Updated SDR 
+* Make requirements for video transmission
