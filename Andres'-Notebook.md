@@ -149,3 +149,7 @@ Testing of the filter and mixer.
 01/28/2025, Semester 2, Sprint 2
 
 * Finalizing the SRS
+
+01/30/2025, Semester 2, Sprint 2
+
+* Finished SRS, and found sizes for resistors and capacitors.
