@@ -153,3 +153,7 @@ Testing of the filter and mixer.
 01/30/2025, Semester 2, Sprint 2
 
 * Finished SRS, and found sizes for resistors and capacitors.
+
+02/06/2025, Semester 2, Sprint 3
+
+* Measured the SDR power output with a spectrum analyzer, and worked on debugging SEED (the software for the SDR)
