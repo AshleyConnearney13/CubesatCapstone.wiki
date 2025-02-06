@@ -87,3 +87,12 @@ You can provide a link to a word doc, google doc, or record our progress right o
 * Worked on SDR receiving flow chart
 * Updated SDR 
 * Make requirements for video transmission
+#### 1/30/2025
+* Worked on SDR flowchart and did some testing
+#### 2/4/2025
+* Meeting with Pekoz
+#### 2/6/2025
+* Retested SDRs to ensure they were working correctly with a spectrum analyzer
+* Worked with Lucien Peyton and Andres for help with evaluating GNU Radio Block variables
+* Investigated phase bandwidth 
+* Transmitted and received and attempted to fix noise
