@@ -259,4 +259,9 @@ This is the GUI interface of what is being transmitted. I used a simple flowgrap
 * Consulted with Dr. Pekoz on some SDR questions and errors
 #### 2/6/2025
 * Worked on fixing the problems using Dr. Pekoz's suggestions and advice
-* Tested SDRs using spectrum analyzer
+* Tested SDRs using a spectrum analyzer
+* After using the spectrum analyzer, we found that the SDRS were transmitting at about -50dBm.
+* When increasing the VGA Gain on the transmitter to its max (47dB), we were able to increase the transmission to about -25dBm while having a 20dB attenuator attached on the receiving side.
+* The SDRs now communicate with each other. but continued debugging is necessary to ensure the right signal is being received. 
+![image](https://github.com/user-attachments/assets/a5fc18df-be9f-412d-bf56-80e25ee43b97)
+
