@@ -76,3 +76,10 @@
 * Worked on SDR receiving flow chart
 * Updated SDR 
 * Make requirements for video transmission
+#### 1/30/2025
+* Worked on the SDR flowcharts to edit errors
+#### 2/4/2025
+* Consulted with Dr. Pekoz on some SDR questions and errors
+#### 2/6/2025
+* Worked on fixing the problems using Dr. Pekoz's suggestions and advice
+* Tested SDRs using spectrum analyzer
