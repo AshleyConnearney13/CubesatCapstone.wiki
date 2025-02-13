@@ -157,3 +157,11 @@ Testing of the filter and mixer.
 02/06/2025, Semester 2, Sprint 3
 
 * Measured the SDR power output with a spectrum analyzer, and worked on debugging SEED (the software for the SDR)
+
+02/11/2025, Semester 2, Sprint 3
+
+* Worked on the SDR, researching, and helping the software side with EE-related information.
+
+02/13/2025, Semester 2, Sprint 3
+
+* I worked on fixing the Jira since it kicked us out, and we talked to Dr.T to see what to do with the Agile Implementation Check.
