@@ -36,15 +36,15 @@ Sprint 5:
 Semester 2, Sprint 3
 
 Hardware: 
-*Finish layout for manufacturing
-*3D print support for DC components per Lucien's request 
-*Manufacture the downconverter
+* Finish layout for manufacturing
+* 3D print support for DC components per Lucien's request 
+* Manufacture the downconverter
 
 Software:
-*Use GNU RADIO to transmit and receive with the HackRF.
-*Reasearch 64 QAM, 128 QAM, and DQPSK.
-*Transmit a easy pattern and receive it (Test via wire, Test via air).
-*Start transmiting video (Test via wire, Test via air).
+* Use GNU RADIO to transmit and receive with the HackRF.
+* Reasearch 64 QAM, 128 QAM, and DQPSK.
+* Transmit a easy pattern and receive it (Test via wire, Test via air).
+* Start transmiting video (Test via wire, Test via air).
 
 Documentation: 
-*Final Alejandro SDD review.
+* Final Alejandro SDD review.
