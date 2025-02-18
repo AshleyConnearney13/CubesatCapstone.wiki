@@ -83,3 +83,10 @@
 #### 2/6/2025
 * Worked on fixing the problems using Dr. Pekoz's suggestions and advice
 * Tested SDRs using spectrum analyzer
+#### 2/11/2025
+* Worked on altering flowcharts to fine tune communication between the SDRs
+#### 2/13/2025
+* Tested SDR communication
+* Discussed backlog items for the rest of the semester
+#### 2/18/2025
+*
