@@ -36,15 +36,16 @@ Sprint 5:
 
 Semester 2, Sprint 1
 
-Test Receive on the SDR
-Research on video transmission and how to implement
+* Test Receive on the SDR
+* Research on video transmission and how to implement
 
 
 Semester 2, Sprint 2
 
-Manufacture
-Complete Final Version of the SRS
-Modify and include video transmission specifications on SRS.
+* Manufacture
+* Complete Final Version of the SRS
+* Modify and include video transmission specifications on SRS.
+* Continued debugging on receiver (fixed by adding more power to the source)
 
 Semester 2, Sprint 3
 
