@@ -32,6 +32,17 @@ Sprint 4 Burndown:
 Sprint 5:
 ![image](https://github.com/user-attachments/assets/8a0612ef-92ec-490f-9c3d-e3ef925afc9a)
 
+Semester 2, Sprint 1
+
+Test Receive on the SDR
+Research on video transmission and how to implement
+
+
+Semester 2, Sprint 2
+
+Manufacture
+Complete Final Version of the SRS
+Modify and include video transmission specifications on SRS.
 
 Semester 2, Sprint 3
 
