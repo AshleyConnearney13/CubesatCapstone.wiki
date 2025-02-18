@@ -165,3 +165,11 @@ Testing of the filter and mixer.
 02/13/2025, Semester 2, Sprint 3
 
 * I worked on fixing the Jira since it kicked us out, and we talked to Dr.T to see what to do with the Agile Implementation Check.
+
+02/16/2025, Semester 2, Sprint 3
+
+* Figuring out GNUradio for Hackrf
+
+02/18/2025, Semester 2, Sprint 3
+
+* Figuring out GNUradio for Hackrf more reasearch
