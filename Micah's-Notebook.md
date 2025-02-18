@@ -265,3 +265,13 @@ This is the GUI interface of what is being transmitted. I used a simple flowgrap
 * The SDRs now communicate with each other. but continued debugging is necessary to ensure the right signal is being received. 
 ![image](https://github.com/user-attachments/assets/a5fc18df-be9f-412d-bf56-80e25ee43b97)
 
+#### 2/11/2025
+* Helped Peyton get the operating system (20.04 Ubuntu) on his machine so he could help with debugging the issue for receiving.
+* Touched base to try to find the underlying issue with the communication between SDRs. Still unsure what the specific problem is, or which side of the communication is causing the incorrect response to be received.
+#### 2/13/2025
+* Guided Andres to get the correct version of gnuradio and the operating system (similar guide as with Peyton).
+* Discussed with both of them what needs to be done regarding the SDR's communication success. OQPSK and DQPSK are some good suggestions, however, we should test if lower modulation schemes can work.
+#### 2/18/2025
+* We got access to another workflow application and gave some new backlog items for the next sprint. This includes: video transmission specifics, steps to debug the communication between SDRs.
+* Continued my research on looking for potential issues for communication.
+* I have some concerns, these being how the clocks may be configured on the HackRFs, so I will keep looking in HackRF tools to see if there is a way to get them to sync before starting the communication between SDRs.
