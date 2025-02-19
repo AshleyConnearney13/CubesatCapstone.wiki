@@ -1,6 +1,7 @@
 This page will have our sprint plans, burndown charts, and backlogs attached to this section. Currently, it is all handled in the Jira, but we can share snapshots of progress here.
 
 ## NOTICE: We lost access to the Jira. Below we will have sprintdowns and backlogs from Scrumwise. Apologies for any inconsistencies.
+Here is the link to our new Scrumwise: [SCRUMWISE](https://www.scrumwise.com/scrum/#/sprints/project/lost-jiro/id-186782-23842-316)
 
 (As of Sprint 5)
 
