@@ -96,3 +96,16 @@ You can provide a link to a word doc, google doc, or record our progress right o
 * Worked with Lucien Peyton and Andres for help with evaluating GNU Radio Block variables
 * Investigated phase bandwidth 
 * Transmitted and received and attempted to fix noise
+* When increasing the VGA Gain on the transmitter to its max (47dB), we were able to increase the transmission to about -25dBm while having a 20dB attenuator attached on the receiving side.
+* The SDRs now communicate with each other. but continued debugging is necessary to ensure the right signal is being received.
+#### 2/11/2025
+* Worked on altering the flowcharts to work with the SDR communication
+#### 2/13/2025
+* More testing with SDR communication
+* discussed backlogs 
+#### 2/18/2025
+* FInalized backlog items and transferred from JIra to scrumwise
+#### 2/20/2025
+* Finished documentation 
+* playing with SDR signals
+#### 
