@@ -2,6 +2,8 @@
 
 * [Home](https://github.com/AshleyConnearney13/CubesatCapstone/wiki)
 
+* [Scrum](https://www.scrumwise.com/scrum/#/sprints/project/lost-jiro/id-186782-23842-316)
+
 * [Documentation](https://github.com/AshleyConnearney13/CubesatCapstone/wiki/Documents-Links)
 
 * [Workflow](https://github.com/AshleyConnearney13/CubesatCapstone/wiki/Workflow)
