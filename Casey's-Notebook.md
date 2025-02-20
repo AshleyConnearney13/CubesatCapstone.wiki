@@ -89,4 +89,7 @@
 * Tested SDR communication
 * Discussed backlog items for the rest of the semester
 #### 2/18/2025
-*
+* Finalized backlog items for the next spring
+#### 2/20/2025
+* troubleshooted SDR flowcharts
+* started sprint
