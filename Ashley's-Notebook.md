@@ -108,4 +108,5 @@ You can provide a link to a word doc, google doc, or record our progress right o
 #### 2/20/2025
 * Finished documentation 
 * playing with SDR signals
+* research 8apsk, and other demodulation types
 #### 
