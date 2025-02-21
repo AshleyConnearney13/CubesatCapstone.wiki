@@ -172,4 +172,8 @@ Testing of the filter and mixer.
 
 02/18/2025, Semester 2, Sprint 3
 
-* Figuring out GNUradio for Hackrf more reasearch
+* Figuring out GNUradio for Hackrf more research
+
+02/20/2025, Semester 2, Sprint 4
+
+* Working on installing a virtual machine to run Ubuntu since it is easier to do Gnuradio with Hackrf with Ubuntu
