@@ -56,5 +56,20 @@ You can provide a link to a word doc, google doc, or record our progress right o
 * Presented poster in the WiDE Lab and LB Atrium
 * Worked on Test Plan test cases
 
+#### 1/14/2025
+
+#### 1/16/2025
+
+#### 1/21/2025
+
+#### 1/23/2025
+
+#### 1/28/2025
+
+#### 1/30/2025
+
+#### 2/4/2025
+
+
 ``#### MM/DD/YYYY`` Is what you can write to make the date appear as above follow it with
 ``*`` to add bullet points to what you completed.
