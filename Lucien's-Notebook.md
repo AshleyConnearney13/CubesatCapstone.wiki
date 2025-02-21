@@ -57,19 +57,41 @@ You can provide a link to a word doc, google doc, or record our progress right o
 * Worked on Test Plan test cases
 
 #### 1/14/2025
+Set up KiCAD with Andres' DXF file
 
 #### 1/16/2025
+Figured out how we will be doing VIAs on a low thickness substrate at 0.51mm
+We will be using conductive epoxy to fill the vias before assembly
 
 #### 1/21/2025
+Started assembling the layout in KiCAD, figuring out where the large LO will go on the board
 
 #### 1/23/2025
+More work on the KiCAD Layout, added coax connectors and finalized placement of components
 
 #### 1/28/2025
+Worked on SRS
 
 #### 1/30/2025
+Finished work on SRS, found issue with KiCAD layout where we need more DC components for the amplifiers. We found the new components we need to make the amplifiers work.
 
-#### 2/4/2025
+#### 2/4/2025 - 2/6/2025
+Medical complication, couldn't work on senior design this week
 
+#### 2/11/2025
+Discussed SDR with teammates, added DC component footprints to KiCAD and changed a surface mount coax connector to a board edge connector.
+
+#### 2/13/2025
+Fixed Ubuntu install and installed GNURadio, did research into QPSK SDR transmission and receiving to help with the software team.
+
+#### 2/16/2025
+Made significant progress on the KiCAD layout, finalized CPWs and created DC component circuitry. Shrunk PCB size and decided to mount the large LO on the bottom of the PCB.
+
+#### 2/18/2025
+Discussed solutions to fix GNURadio/HackRF with teammates.
+
+#### 2/20/2025
+Finalized KiCAD layout with copper fill to realize CPWs. After component size confirmation once they arrive I will manufacture it in the LPKF and do the VIA process, hopefully next week on Tuesday or Thursday.
 
 ``#### MM/DD/YYYY`` Is what you can write to make the date appear as above follow it with
 ``*`` to add bullet points to what you completed.
