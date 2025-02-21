@@ -93,5 +93,9 @@ Discussed solutions to fix GNURadio/HackRF with teammates.
 #### 2/20/2025
 Finalized KiCAD layout with copper fill to realize CPWs. After component size confirmation once they arrive I will manufacture it in the LPKF and do the VIA process, hopefully next week on Tuesday or Thursday.
 
+![image](https://github.com/user-attachments/assets/3580fbb3-42f9-404a-adc9-672adcadb627)
+![image](https://github.com/user-attachments/assets/2e2794cd-2161-477e-ab6c-230ae3ccc993)
+
+
 ``#### MM/DD/YYYY`` Is what you can write to make the date appear as above follow it with
 ``*`` to add bullet points to what you completed.
