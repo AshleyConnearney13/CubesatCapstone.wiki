@@ -118,4 +118,52 @@ Veterans Day and Career Fair
 
 #### 12/05/2024
 
-*   Presented poster
+*   I presented the poster
+
+#### 01/14/2025
+
+*   I started working on the drawing up the dimensions of the antenna mount that needs to be 3D printed
+
+#### 01/16/2025
+
+*   I started to setup our hardware layout of our system in the Anechoic chamber
+
+#### 01/21/2025
+
+*   I printed out the antenna mount with black pla filament and affirmed that the piece would work
+
+#### 01/28/2025
+
+*   I worked on finalizing the SRS
+
+#### 01/30/2025
+
+*   I finished the SRS, and found sizes for resistors and capacitors
+
+#### 02/06/2025
+
+*   I measured the SDR power output with a spectrum analyzer and started researching modulation schemes for coherent signal recovery
+
+#### 02/11/2025
+
+*   I worked on the SDR, researching, and helping the software side with EE-related information
+
+#### 02/13/2025
+
+*   I continued working on researching as this will continue for a while until we reach an acceptable modulation scheme, then optimize it
+
+#### 02/16/2025
+
+*   I started implementing my own .grc files (GNU Radio files) into GNU Radio to test the flowcharts to see if we can achieve optimal performance
+
+#### 02/18/2025
+
+*   I did more research as the prior flowcharts were unsuccessful. However, in the right direction.
+
+#### 02/20/2025
+
+*   I had some success today with Micah as we made a few gain parameters variable, so that we could safely change the gains while transmitting and receiving.
+
+*   I noticed that we were receiving good data in the constellation diagram. However, the results were still very noisy.
+
+*   I plan to research and implement different modulation schemes next time to better optimize our results.
