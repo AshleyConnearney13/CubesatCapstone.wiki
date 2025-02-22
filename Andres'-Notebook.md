@@ -177,3 +177,7 @@ Testing of the filter and mixer.
 02/20/2025, Semester 2, Sprint 4
 
 * Working on installing a virtual machine to run Ubuntu since it is easier to do Gnuradio with Hackrf with Ubuntu
+
+02/21/2025, Semester 2, Sprint 4
+
+* Tried changing the already existing QPSK to APSK, but ran to multiple difficulties, mainly the gnuradio not having a DVB-S2X Demodulator.
