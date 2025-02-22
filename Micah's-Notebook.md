@@ -291,3 +291,6 @@ Transmit
 ![image](https://github.com/user-attachments/assets/2887a029-6337-4c33-a63c-edd6705f8030)
 In this, I am looking at replacing the old decimating filter with an RRC filter which I read online was better for this. Also added a delay (calculated by samples per symbol / 2) right before the filter.
 * Will have to modify the receive side too.
+![image](https://github.com/user-attachments/assets/16f64b1f-36ad-40eb-a103-0e1c5663a31e)
+* Key changes here are: The addition of the RRC filter, damping factor slider, and removal of costas loop. 
+* I am unsure if this is the correct way, but we shall test it and see if the costas loop is necessary.
