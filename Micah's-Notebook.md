@@ -275,3 +275,19 @@ This is the GUI interface of what is being transmitted. I used a simple flowgrap
 * We got access to another workflow application and gave some new backlog items for the next sprint. This includes: video transmission specifics, steps to debug the communication between SDRs.
 * Continued my research on looking for potential issues for communication.
 * I have some concerns, these being how the clocks may be configured on the HackRFs, so I will keep looking in HackRF tools to see if there is a way to get them to sync before starting the communication between SDRs.
+#### 2/20/2025
+* Played with the power values on the SDRs
+* Better signal it seems but it isnt quite there.
+Receive
+![image](https://github.com/user-attachments/assets/a33df948-f20b-4ead-9c1e-d9f224feffd7)
+Transmit
+![image](https://github.com/user-attachments/assets/4b744226-6170-44dd-b343-61881938c758)
+* Specific values: 
+* Transmission VGA: 40
+* Receive VGA: 40
+* Receive IF: 30
+#### 2/22/2025
+* Did some research and made progress on making an OQPSK Transmission flowchart.
+![image](https://github.com/user-attachments/assets/2887a029-6337-4c33-a63c-edd6705f8030)
+In this, I am looking at replacing the old decimating filter with an RRC filter which I read online was better for this. Also added a delay (calculated by samples per symbol / 2) right before the filter.
+* Will have to modify the receive side too.
