@@ -279,9 +279,9 @@ This is the GUI interface of what is being transmitted. I used a simple flowgrap
 * Played with the power values on the SDRs
 * Better signal it seems but it isnt quite there.
 Receive
-![image](https://github.com/user-attachments/assets/a33df948-f20b-4ead-9c1e-d9f224feffd7)
+![image](https://github.com/user-attachments/assets/2fede854-9bff-4479-9307-6c51b95a653a)
 Transmit
-![image](https://github.com/user-attachments/assets/4b744226-6170-44dd-b343-61881938c758)
+![image](https://github.com/user-attachments/assets/01bbfb10-a22c-4cef-9c06-b51d76653822)
 * Specific values: 
 * Transmission VGA: 40
 * Receive VGA: 40
