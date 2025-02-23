@@ -294,3 +294,11 @@ In this, I am looking at replacing the old decimating filter with an RRC filter 
 ![image](https://github.com/user-attachments/assets/16f64b1f-36ad-40eb-a103-0e1c5663a31e)
 * Key changes here are: The addition of the RRC filter, damping factor slider, and removal of costas loop. 
 * I am unsure if this is the correct way, but we shall test it and see if the costas loop is necessary.
+* When doing the apsk research, I noticed that a block may need to be custom and added.
+* steps i took to do this: 
+* gr_modtool newmod mymodule
+* cd gr-mymodule
+* gr_modtool add -t general -l python my_block
+* add_subdirectory(python/mymodule)
+* Those commands allow me to make the blocks after coding a python file.
+
