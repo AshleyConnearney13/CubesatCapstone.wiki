@@ -93,3 +93,7 @@
 #### 2/20/2025
 * troubleshooted SDR flowcharts
 * started sprint
+#### 2/25/2025
+* researched pilot signal
+* Worked on creating pilot signal block
+* worked on crating new flowcharts using pilot signal
