@@ -109,4 +109,6 @@ You can provide a link to a word doc, google doc, or record our progress right o
 * Finished documentation 
 * playing with SDR signals
 * research 8apsk, and other demodulation types
-#### 
+#### 2/25/2025
+* began working on a custom gnu radio block for amplitude phase shift keying
+* 
