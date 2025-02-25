@@ -189,3 +189,5 @@ Testing of the filter and mixer.
 02/25/2025, Semester 2, Sprint 4
 
 * Researching how to do the Rx (Receiving) for APSK without the DVB-S2X modulator.
+
+* Tested QPSK and OSPSK, but we still need to figure out why the Rx is so distorted.
