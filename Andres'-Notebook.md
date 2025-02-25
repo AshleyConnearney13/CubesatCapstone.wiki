@@ -181,3 +181,11 @@ Testing of the filter and mixer.
 02/21/2025, Semester 2, Sprint 4
 
 * Tried changing the already existing QPSK to APSK, but ran to multiple difficulties, mainly the gnuradio not having a DVB-S2X Demodulator.
+
+02/24/2025, Semester 2, Sprint 4
+
+* Made the Tx (transmission) for APSK.
+
+02/25/2025, Semester 2, Sprint 4
+
+* Researching how to do the Rx (Receiving) for APSK without the DVB-S2X modulator.
