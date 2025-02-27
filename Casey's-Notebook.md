@@ -97,3 +97,6 @@
 * researched pilot signal
 * Worked on creating pilot signal block
 * worked on crating new flowcharts using pilot signal
+#### 2/27/2025
+* finished making the 8apsk transmission flowchart
+* worked on creating a 8apsk receiving flowchart
