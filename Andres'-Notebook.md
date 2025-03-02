@@ -191,3 +191,15 @@ Testing of the filter and mixer.
 * Researching how to do the Rx (Receiving) for APSK without the DVB-S2X modulator.
 
 * Tested QPSK and OSPSK, but we still need to figure out why the Rx is so distorted.
+
+02/27/2025, Semester 2, Sprint 4
+
+* Was sick, but tried to help with the Gnuradio.
+
+03/01/2025, Semester 2, Sprint 4
+
+* looked for receiving DVB-S2X into the Gnuradio
+
+03/02/2025, Semester 2, Sprint 4
+
+* looked for receiving DVB-S2X into the Gnuradio
