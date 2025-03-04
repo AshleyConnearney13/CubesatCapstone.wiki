@@ -203,3 +203,7 @@ Testing of the filter and mixer.
 03/02/2025, Semester 2, Sprint 4
 
 * looked for receiving DVB-S2X into the Gnuradio
+
+03/04/2025, Semester 2, Sprint 4
+
+* looked for receiving DVB-S2X into the Gnuradio
