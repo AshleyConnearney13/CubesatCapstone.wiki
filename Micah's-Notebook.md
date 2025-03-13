@@ -302,3 +302,38 @@ In this, I am looking at replacing the old decimating filter with an RRC filter 
 * add_subdirectory(python/mymodule)
 * Those commands allow me to make the blocks after coding a python file.
 
+#### 03/12/2025
+
+* Having issues getting dvbt to work in our favor. Another approach to do the same thing may already exist.
+* Example code for Osmocom:
+   cat output.ts | hackrf_transfer -f 474000000 -s 8000000 -a 1 -x 40
+Where: 
+-f 474000000 → Sets frequency 474 MHz.
+-s 8000000 → Sets sample rate to 8 MHz.
+-a 1 → Enables antenna amplifier.
+-x 40 → Transmitter gain (adjust as needed).
+
+* To receive: vlc dvb://frequency=474000
+
+* If still does not work: Use FFmpeg to generate dvb-t transport stream
+ffmpeg -i input_video.mp4 -c:v mpeg2video -b:v 2M -c:a mp2 -b:a 128k -f mpegts output.ts
+
+Where:
+-c:v mpeg2video → Encodes video in MPEG-2 (DVB-compatible).
+-c:a mp2 → Encodes audio in MP2 format.
+-b:v 2M → Sets bitrate to 2 Mbps.
+-f mpegts → Forces MPEG Transport Stream format.
+
+* transmit
+dvbstream -f 474000 -bw 8 -m 64qam -cr 3_4 -gi 1_32 -t 8 output.ts
+-f 474000 → Frequency 474 MHz (adjust for your SDR).
+-bw 8 → 8 MHz bandwidth (DVB-T standard).
+-m 64qam → Uses 64-QAM modulation.
+-cr 3_4 → Code rate 3/4 (DVB-T FEC).
+-gi 1_32 → Guard interval 1/32.
+-t 8 → 8K transmission mode.
+
+* Again, another approach may be needed that does not depend on this repository of gnuradio. For some reason it likely is deprecated and needs a version that matches it.
+
+
+
