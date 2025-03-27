@@ -207,3 +207,40 @@ Testing of the filter and mixer.
 03/04/2025, Semester 2, Sprint 4
 
 * looked for receiving DVB-S2X into the Gnuradio
+
+03/06/2025, Sprint 4
+
+* gave instructions for next steps of the simulation and the video transmission.
+
+03/11/2025, Sprint 5
+
+* Research about live transmission.
+
+03/13/2025, Sprint 5
+
+* Research about live transmission.
+
+03/18/2025, Sprint 5
+
+* Spring break
+
+03/20/2025, Sprint 5
+
+* Spring break
+
+03/24/2025, Sprint 5
+
+* Worked on cmd commands for the live transmission.
+
+03/25/2025, Sprint 5
+
+* Successful live transmission from file to file.
+
+03/26/2025, Sprint 5
+
+* Successful live transmission from UDP to UDP.
+
+03/27/2025, Sprint 5
+
+* Successful live transmission from UDP (Gnuradio) to UDP (Gnuradio).
+
