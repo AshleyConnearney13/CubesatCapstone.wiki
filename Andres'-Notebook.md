@@ -244,8 +244,10 @@ Testing of the filter and mixer.
 
 * Successful live transmission from UDP (Gnuradio) to UDP (Gnuradio).
 
-04/01/2025, Sprint 6
+04/01/2025, Sprint 5
 
 * Test live transmission from file (Gnuradio) to file (Gnuradio).
 
+04/03/2025, Sprint 6
 
+* Test live transmission from file (Gnuradio) to file (Gnuradio), debugging the receiving side.
