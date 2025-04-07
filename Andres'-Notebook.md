@@ -255,3 +255,19 @@ Testing of the filter and mixer.
 04/04/2025, Sprint 6
 
 * Make a block diagram for live transmission from UDP (Gnuradio) to UDP (Gnuradio).
+
+04/05/2025, Sprint 6
+
+* Make a block diagram for live transmission from UDP (Gnuradio) to UDP (Gnuradio).
+
+04/06/2025, Sprint 6
+
+* Make a block diagram for live transmission from UDP (Gnuradio) to UDP (Gnuradio).
+
+04/07/2025, Sprint 6
+
+* Tested live transmission from UDP (Gnuradio) to UDP (Gnuradio), problems with missing packets, need to rework the system.
+
+04/08/2025, Sprint 6
+
+* 
