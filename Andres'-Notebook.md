@@ -251,3 +251,7 @@ Testing of the filter and mixer.
 04/03/2025, Sprint 6
 
 * Test live transmission from file (Gnuradio) to file (Gnuradio), debugging the receiving side.
+
+04/04/2025, Sprint 6
+
+* Make a block diagram for live transmission from UDP (Gnuradio) to UDP (Gnuradio).
