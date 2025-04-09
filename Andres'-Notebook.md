@@ -270,4 +270,8 @@ Testing of the filter and mixer.
 
 04/08/2025, Sprint 6
 
-* 
+* Tested Micah's block diagram, with no success demodulating.
+
+04/09/2025, Sprint 6
+
+* Doing file-to-file tests for modulation and demodulation.
