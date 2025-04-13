@@ -279,3 +279,11 @@ Testing of the filter and mixer.
 04/10/2025, Sprint 6
 
 * Successful simulation UDP to UDP streaming video QPSK modulation and demodulation (takes 3 minutes and 30 seconds to show up and it runs at 7 fps). Optimizations are needed to run from SDR to SDR.
+
+04/11/2025, Sprint 6
+
+* Working on sending from SDR to SDR.
+
+04/12/2025, Sprint 6
+
+* Working on sending from SDR to SDR.
