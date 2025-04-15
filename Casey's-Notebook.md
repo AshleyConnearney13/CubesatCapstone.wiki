@@ -105,6 +105,20 @@
 #### 3/6/2025
 * Continues 8APSK and debugged
 #### 3/18/2025
-* 
+* Working on 8APSK
 #### 3/25/2025
-*
+* Working on 8APSK
+#### 3/27/2025
+* Worked on test plan testing
+#### 4/1/2025
+* Worked on testing
+#### 4/3/2025
+* Working on video
+#### 4/8/2025
+* Working on video
+#### 4/10/2025
+* Working on video
+#### 4/15/2025
+* Working on poster
+#### 4/27/2025
+* Poster
