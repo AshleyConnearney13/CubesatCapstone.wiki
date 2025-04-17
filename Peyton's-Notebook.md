@@ -306,4 +306,4 @@ Veterans Day and Career Fair
 
 *   I got the PDU flow working again. Tested video transmission using the MPEG-TS over UDP setup.
 
-*   Success! Achieved somewhat stable, low-latency video transmission viewable in VLC. Quality is still low-resolution and occasionally glitchy, but it's recognizable live video. Next steps: optimize compression settings in ffmpeg and fine-tune GRC parameters for better robustness.
+*   Failed, I switched routes due to time-frame and created a simple flowchart that will allow us to transmit a simple audio tone, which will be FM modulated.
