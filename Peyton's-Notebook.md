@@ -306,4 +306,8 @@ Veterans Day and Career Fair
 
 *   I got the PDU flow working again. Tested video transmission using the MPEG-TS over UDP setup.
 
-*   Failed, I switched routes due to time-frame and created a simple flowchart that will allow us to transmit a simple audio tone, which will be FM modulated.
+![image](https://github.com/user-attachments/assets/ffebf837-24f6-446f-a3aa-9ee3ebeca551)
+
+*   We received video over UDP but not over our SDR's unfortunately. 
+
+*   I switched routes due to time-frame and created a simple flowchart that will allow us to transmit a simple audio tone, which will be FM modulated.
