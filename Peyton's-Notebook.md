@@ -167,3 +167,143 @@ Veterans Day and Career Fair
 *   I noticed that we were receiving good data in the constellation diagram. However, the results were still very noisy.
 
 *   I plan to research and implement different modulation schemes next time to better optimize our results.
+
+
+#### 02/25/2025
+
+*   I researched various modulation schemes suitable for video transmission over SDR.
+
+*   I focused on QPSK and 8-PSK due to their balance between data rate and noise resilience.
+
+*   I experimented with the Constellation Modulator and QAM Mod blocks in GNU Radio Companion.
+
+*   Initial tests with QPSK showed cleaner constellation plots than the previous setup but still some rotational ambiguity.
+
+*   I need to look into adding differential coding or specific synchronization blocks to resolve the rotation.
+
+#### 02/27/2025 
+
+*   I implemented Differential PSK Modulator/Demodulator blocks (DBPSK Mod/DBPSK Demod, DQPSK Mod/DQPSK Demod).
+
+*   This significantly improved the stability of the constellation points.
+
+*   I attempted to stream a simple video file, transmission side: File Source -> Throttle -> DQPSK Mod -> UHD USRP Sink.
+
+*   On the receiver side: UHD USRP Source -> DQPSK Demod -> File Sink. The received file was corrupted.
+
+*   I realized that I need proper packet framing and potentially error correction for reliable video data transfer.
+
+#### 03/04/2025 
+
+*   I researched GNU Radio blocks for packet handling. Investigated Packet Encoder/Packet Decoder and Tagged Stream blocks.
+
+*   I started designing a GRC flowchart incorporating packet structure.
+
+*   I decided to use Protocol Formatter and Protocol Parser for more control over packet headers and payloads.
+
+*   I ran into issues understanding how to interface the video stream (likely UDP) with these packet blocks effectively.
+
+#### 03/06/2025
+
+*   I focused on capturing video input into the GRC flowgraph. Explored using Video SDL Source or interfacing with GStreamer via UDP.
+
+*   I successfully set up a UDP Source block to receive a raw video stream (e.g., from VLC or ffmpeg) on a specific port.
+
+*   I need to figure out how to structure this raw data into packets suitable for the Protocol Formatter block.
+
+*   I discussed payload size limitations with Micah.
+
+
+#### 03/10/2025-03/16/2025 
+
+*   Spring Break- didn't work on it
+
+#### 03/18/2025
+
+*   I worked on fine-tuning synchronization. Experimented with Polyphase Clock Sync and Costas Loop blocks on the receiver side.
+
+*   I adjusted parameters for the Costas Loop (loop bandwidth, order) to get better carrier frequency lock.
+
+*   This seemed to stabilize the demodulation process.
+
+*   The combination of FEC and better sync improved results, but the video output (when piped to a file and viewed later) is still very glitchy and drops frames.
+
+#### 03/20/2025
+
+*   I focused on the video data itself.
+
+*   I realized transmitting raw, uncompressed video requires a very high data rate, likely exceeding the reliable capacity of our current setup.
+
+*   I researched low-latency video compression suitable for streaming (e.g., MPEG Transport Stream with H.264).
+
+*   I plan is to use an external tool like ffmpeg to compress/encapsulate the video into a TS stream, send it via UDP to GRC, packetize it, modulate, transmit, and reverse the process.
+
+#### 03/25/2025
+
+*   I set up an ffmpeg command to capture video input and stream it as an MPEG-TS over UDP.
+
+*   I modified the GRC transmitter: UDP Source -> Packet Encoder -> CC Encoder -> DQPSK Mod -> UHD USRP Sink.
+
+*   I modified the GRC receiver: UHD USRP Source -> Costas Loop -> DQPSK Demod -> CC Decoder -> Packet Decoder -> UDP Sink.
+
+*   I used VLC to try and receive the UDP stream from the GRC receiver. Saw brief moments of recognizable video but mostly grey screen or artifacts.
+
+#### 03/27/2025
+
+*   Troubleshooting the UDP Sink/Source interface between GRC and external applications (ffmpeg/VLC).
+
+*   I ensured IP addresses and ports match.
+
+*   I used Wireshark to monitor UDP traffic. Confirmed packets are leaving the GRC receiver but seem malformed or out of order for VLC.
+
+*   I suspect issues with how Packet Decoder outputs data or potential buffer overflows in the UDP Sink.
+
+#### 04/01/2025
+
+*   I adjusted buffer sizes in the UDP Sink block. Also experimented with the payload size in the Packet Encoder/Decoder to better match typical MTU sizes (around 1472 bytes for Ethernet payloads within UDP).
+
+*   I tested different FEC parameters (code rate, constraint length). A lower code rate (more redundancy) helps but reduces the usable data rate.
+
+*   I slightly more stable video output in VLC, but still frequent freezes and blockiness.
+
+#### 04/03/2025
+
+*   I focused entirely on optimizing the GNU Radio synchronization blocks. Replaced Costas Loop with MPSK Receiver block which combines several sync steps (timing, phase, frequency).
+
+*   I tuned parameters for the MPSK Receiver (alpha, gain_mu, gain_omega, etc.). This seems more robust than the separate blocks.
+
+*   Collaboration session with Micah: we systematically varied SDR gains and filter parameters while monitoring the constellation plot and received UDP stream quality.
+
+*   We found a gain range that minimized clipping but maximized signal power.
+
+#### 04/08/2025
+
+*   I investigated adaptive equalization blocks (LMS DD Equalizer, CMA Equalizer) to compensate for channel fading/multipath effects, which might be contributing to errors.
+
+*   I integrated a CMA Equalizer after the UHD USRP Source and before the MPSK Receiver.
+
+*   I saw a marginal improvement in the constellation diagram clarity, suggesting the equalizer is helping mitigate some channel distortion. Video quality still poor.
+
+#### 04/10/2025
+
+*   I revisited packetization. Explored using Tagged File PDU blocks to handle data as discrete PDUs (Protocol Data Units) rather than continuous streams, potentially simplifying state management.
+
+*   I started refactoring the GRC flowcharts to use PDU-based blocks (PDU to Tagged Stream, Tagged Stream to PDU). This requires changing how data flows between many blocks.
+
+*   I ran out of time before fully testing the PDU approach. Seems promising but needs careful implementation.
+
+#### 04/15/2025
+
+*   I completed the transition to PDU-based flowgraphs for packet handling. Used UDP Source -> Stream to PDU -> PDU Filter (custom block started to add headers) -> CC Encoder -> DQPSK Mod -> UHD USRP Sink. Receiver is the reverse.
+
+*   I'm struggling with creating a custom GRC block (PDU Filter) in Python to correctly add/remove sequence numbers or other metadata to PDUs. Debugging embedded Python blocks in GRC is tricky.
+
+*   Video transmission is currently broken due to PDU handling issues. Don't know how to fix this.
+
+#### 04/17/2025
+
+*   I spent significant time debugging the PDU handling logic. Simplified the approach: used standard Tagged Stream to PDU blocks and relied on the built-in packet blocks (Packet Encoder/Decoder) configured to work with PDUs.
+
+*   I got the PDU flow working again. Tested video transmission using the MPEG-TS over UDP setup.
+
+*   Success! Achieved somewhat stable, low-latency video transmission viewable in VLC. Quality is still low-resolution and occasionally glitchy, but it's recognizable live video. Next steps: optimize compression settings in ffmpeg and fine-tune GRC parameters for better robustness.
