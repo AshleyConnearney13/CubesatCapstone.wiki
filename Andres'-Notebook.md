@@ -304,3 +304,6 @@ Testing of the filter and mixer.
 
 * Working on sending from SDR to SDR.
 
+04/17/2025, Sprint 6
+
+* Working on sending from SDR to SDR.
