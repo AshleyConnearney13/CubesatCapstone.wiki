@@ -323,9 +323,9 @@ Testing of the filter and mixer.
 04/21/2025, Sprint 6
 
 * Trying to fix these error messages
-bbdeheader_bb ⚠️ Baseband header invalid (dfl > kbch - 80).
-bbdeheader_bb ⚠️ Baseband header invalid (dfl not a multiple of 8).
-bbdeheader_bb ⚠️ Baseband header invalid (syncd > dfl).
+* bbdeheader_bb ⚠️ Baseband header invalid (dfl > kbch - 80).
+* bbdeheader_bb ⚠️ Baseband header invalid (dfl not a multiple of 8).
+* bbdeheader_bb ⚠️ Baseband header invalid (syncd > dfl).
 
 04/22/2025, Sprint 6
 
