@@ -1,1 +1,1 @@
-#### GNU Radio FLowcharts and commands
+#### GNU Radio Flowcharts and commands
