@@ -121,24 +121,27 @@ You can provide a link to a word doc, google doc, or record our progress right o
 #### 3/18/2025
 * Working on 8APSK
 #### 3/25/2025
-* Working on 8APSK
+* Casey and I completed 8APSK flowchart, sent to micah for testing. 
 #### 3/27/2025
-* Executed tests on the test plan
+* Executed tests on the test plan document. 
 #### 4/1/2025
-* Worked on testing
+* Executed tests on the test plan document and finished final document. 
 #### 4/3/2025
-* Working on video transmissions
+* Working on video transmissions.
+* We are working from SDR simulation environment backwards to try and debug. 
+* Issue: having a lot of delay and low quality video. 
 #### 4/8/2025
-* Working on video transmissions
+* Continued working on video transmissions
 #### 4/10/2025
-* Working on video transmissions
+* Working on actual video transmissions
+* Issue: Transmitting at 42.2 GHz, which is the max on the SDR, but it is transmitting 10 GHz lower. 
 #### 4/15/2025
 * Working on poster 
-* Decided to scale back to sound transmission with QPSK rather than video
+* Decided to scale back to sound transmission with QPSK rather than video (as advised)
 #### 4/21/2025
 * Turned in final poster for printing
 #### 4/22/2025
 * Peer review
-* Working on 10-minute video
+* Working on the 10-minute video
 #### 4/27/2025
 * Final poster presentation and demonstrations!
