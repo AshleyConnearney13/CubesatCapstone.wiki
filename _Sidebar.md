@@ -8,6 +8,8 @@
 
 * [Workflow](https://github.com/AshleyConnearney13/CubesatCapstone/wiki/Workflow)
 
+* [GNU Radio Flowcharts and Commands](https://github.com/AshleyConnearney13/CubesatCapstone/wiki/GNU-Radio-Flowcharts-and-Commands)
+
 **Engineering Notebooks**
 * [Guidelines On How to Update Notebook (If doing it through GitHub](https://github.com/AshleyConnearney13/CubesatCapstone/wiki/Guidelines-on-Engineering-Notebook)
 
