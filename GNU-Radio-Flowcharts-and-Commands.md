@@ -24,7 +24,14 @@ ffmpeg -re -f v4l2 -i /dev/video0 \
 -c:v libx264 -preset ultrafast -tune zerolatency -b:v 5M -r 30 -s 640x480 \
 -f mpegts "udp://127.0.0.1:12347?pkt_size=1472"
 
+##
+**This is good for simulation, it means it is trying to read the bytes being received from the Gnuradio (Show the live stream)**
 
+<img width="635" alt="image" src="https://github.com/user-attachments/assets/5e4d6e7c-5dbc-4316-8012-0aa1feab7f52" />
+
+**This means the video stream is being made**
+
+<img width="637" alt="image" src="https://github.com/user-attachments/assets/efe20c5d-eaf1-4760-b319-01bd4bff52bf" />
 
 ##
 **File .ts simulation and real life**
