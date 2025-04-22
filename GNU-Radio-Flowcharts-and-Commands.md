@@ -27,7 +27,7 @@ ffmpeg -re -f v4l2 -i /dev/video0 \
 
 
 ##
-**File .ts simulation and real life **
+**File .ts simulation and real life**
 
 Gnuradio flowcharts don't work, because of these errors 
 
