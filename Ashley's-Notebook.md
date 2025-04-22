@@ -149,7 +149,7 @@ You can provide a link to a word doc, google doc, or record our progress right o
 * Continued working on video transmissions
 #### 4/10/2025
 * Working on actual video transmissions
-* Issue: Transmitting at 42.2 GHz, which is the max on the SDR, but it is transmitting 10 GHz lower. 
+* Issue: Transmitting at 4.2 GHz, which is the max on the SDR, but it is transmitting 1 GHz lower. 
 #### 4/15/2025
 * Met with Olivia Li for advice on system. 
 * Tx/Rx Flowchart: UDP Source: If not already set, try increasing the packet size to the MTU limit (~1472 bytes for UDP over Ethernet).
