@@ -16,7 +16,7 @@
                                                        **CMD COMMANDS**
 **UDP simulation follow the order.**
 
-It takes about 2 minutes to start showing the video (be patience)
+**It takes about 2 minutes to start showing the video (be patient)**
 
 * Start the receiver Gnuradio
 
