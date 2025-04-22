@@ -41,12 +41,15 @@ bbdeheader_bb ⚠️ Baseband header invalid (syncd > dfl).
 * Clean up previous files
 
 kill $(jobs -p) 2>/dev/null
+
 rm -f /tmp/video.ts /tmp/received.ts
+
 rm -f /tmp/video.ts /tmp/received.ts
 
 * Create the transmitter file and receiver pipe
 
 touch /tmp/video.ts
+
 mkfifo /tmp/received.ts
 
 * Start the transmitter
