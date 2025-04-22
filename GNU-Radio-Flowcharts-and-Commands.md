@@ -30,8 +30,11 @@ ffmpeg -re -f v4l2 -i /dev/video0 \
 **File .ts simulation and real life 
 
 (Gnuradio flowcharts don't work, because of this errors 
+
 bbdeheader_bb ⚠️ Baseband header invalid (dfl > kbch - 80).
+
 bbdeheader_bb ⚠️ Baseband header invalid (dfl not a multiple of 8).
+
 bbdeheader_bb ⚠️ Baseband header invalid (syncd > dfl).)
 
 
