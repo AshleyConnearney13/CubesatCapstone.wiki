@@ -1,9 +1,9 @@
 #### Set up
-
+* We used a Linux (Ubuntu) Virtual Box
 <img width="634" alt="image" src="https://github.com/user-attachments/assets/1c709b31-3e69-481a-894e-8be324b4ad54" />
-
+* This is the Ubuntu Version
 <img width="444" alt="image" src="https://github.com/user-attachments/assets/71e19e8e-7ba3-4b04-a9ca-d3f97eefbb64" />
-
+* This is the Gnuradio Version
 <img width="832" alt="image" src="https://github.com/user-attachments/assets/766485fb-e344-456e-8bf1-372d5aa41748" />
 
 
