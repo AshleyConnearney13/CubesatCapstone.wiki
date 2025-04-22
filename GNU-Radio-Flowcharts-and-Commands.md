@@ -1,3 +1,15 @@
+#### Set up
+
+<img width="634" alt="image" src="https://github.com/user-attachments/assets/1c709b31-3e69-481a-894e-8be324b4ad54" />
+
+<img width="444" alt="image" src="https://github.com/user-attachments/assets/71e19e8e-7ba3-4b04-a9ca-d3f97eefbb64" />
+
+<img width="832" alt="image" src="https://github.com/user-attachments/assets/766485fb-e344-456e-8bf1-372d5aa41748" />
+
+
+
+
+
 #### GNU Radio Flowcharts and commands
 
 **CMD commands
