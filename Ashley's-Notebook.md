@@ -115,31 +115,51 @@ You can provide a link to a word doc, google doc, or record our progress right o
 * finished making the 8apsk transmission flowchart
 * worked on creating a 8apsk receiving flowchart
 #### 3/4/2025
-* Worked on 8APSK receiving flowchart 
+* Worked on RX 8APSK receiving flowchart.
+* Focused on defining symbol mapping and demodulator block structure in GNU Radio.
+* Began mapping expected input-output behavior to help with debugging later stages.
 #### 3/6/2025
-* Continues 8APSK and debugged
+* Continued working on RX 8APSK.
+* Debugged symbol decoding inconsistencies; realized phase ambiguity was causing symbol misalignment.
+* Investigated constellation sync and began testing with a known input stream to validate decoding.
 #### 3/18/2025
-* Working on 8APSK
+* Continued refining RX 8APSK demodulator.
+* Verified symbol-to-bit mapping accuracy by comparing output against expected bitstreams.
+* Checked timing synchronization and confirmed that incorrect timing recovery was still introducing errors.
 #### 3/25/2025
-* Casey and I completed 8APSK flowchart, sent to micah for testing. 
+* Casey and I completed RX 8APSK flowchart.
+* Flowchart finalized with updated stages: pre-processing, timing recovery, carrier recovery, symbol decoding, and output validation.
+* Sent flowchart to Micah for feedback/testing in simulated environment.
 #### 3/27/2025
-* Executed tests on the test plan document. 
+* Executed functional tests from the test plan document.
+* Verified signal reception under normal and noisy conditions.
+* Logged results including symbol error rate and mrore
 #### 4/1/2025
-* Executed tests on the test plan document and finished final document. 
+* Continued executing tests per finalized test plan.
+* Measured packet error rates and monitored buffer overflows.
+* Confirmed test coverage for RX path; began prepping test log and document for final submission.
 #### 4/3/2025
-* Working on video transmissions.
-* We are working from SDR simulation environment backwards to try and debug. 
-* Issue: having a lot of delay and low quality video. 
+* Began working on video transmissions over SDR.
+* Used a simulated video stream (compressed format) to test transmission and reception over QPSK.
+* Debugging started from SDR simulation backward: found that latency and quality issues stemmed from incorrect buffer sizes and packet timing mismatch.
+* Noted packet loss due to mismatched sample rates between TX and RX chains.
 #### 4/8/2025
+* Investigated packet fragmentation and its effect on video quality.
+* Identified potential fixes: increasing FIFO buffer size, adjusting USRP sample rate
 * Continued working on video transmissions
 #### 4/10/2025
 * Working on actual video transmissions
 * Issue: Transmitting at 42.2 GHz, which is the max on the SDR, but it is transmitting 10 GHz lower. 
 #### 4/15/2025
+* Met with Olivia Li for advice on system. 
+* Tx/Rx Flowchart: UDP Source: If not already set, try increasing the packet size to the MTU limit (~1472 bytes for UDP over Ethernet).
+* Rolloff Factor: Consider lowering it (e.g., from 0.2 to 0.1 or 0.05) to reduce bandwidth usage, which might help with timing issues.
+* Throttle Block: This block limits the flow rate. try removing it to see if performance improves.
 * Working on poster 
-* Decided to scale back to sound transmission with QPSK rather than video (as advised)
+#### 4/17/2025
+* Decided to scale back to audio transmission, with QPSK as advised from TA Alejandro and a few professors.
 #### 4/21/2025
-* Turned in final poster for printing
+* Group turned in final poster for printing
 #### 4/22/2025
 * Peer review
 * Working on the 10-minute video
