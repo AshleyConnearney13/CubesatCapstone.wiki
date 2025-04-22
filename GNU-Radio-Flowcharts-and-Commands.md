@@ -66,6 +66,8 @@ ffmpeg -re -f v4l2 -i /dev/video0 \
 
 <img width="829" alt="image" src="https://github.com/user-attachments/assets/e79c7b94-a067-42e4-a51b-0b25f6c0f6a2" />
 
+<img width="832" alt="image" src="https://github.com/user-attachments/assets/396f96b2-e7eb-491b-ac6b-c85b8d534104" />
+
 
 ##
 **File .ts simulation and real life**
