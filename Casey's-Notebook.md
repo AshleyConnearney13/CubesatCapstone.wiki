@@ -108,17 +108,37 @@
 * Working on 8APSK
 #### 3/25/2025
 * Working on 8APSK
+* time synchronization
 #### 3/27/2025
 * Worked on test plan testing
 #### 4/1/2025
-* Worked on testing
+* Worked on testing for test plan
+* Measured packet error rates 
 #### 4/3/2025
 * Working on video
+* Used a simulated video stream to test over QPSK.
+* Debugging started from SDR simulation backward
+* Latency and quality issues stemmed from incorrect buffer sizes and packet timing
+* Mismatched sample rates between TX and RX chains.
 #### 4/8/2025
 * Working on video
+* packet fragmentation and video quality
+* increasing FIFO buffer size
+* adjusting USRP sample rate
 #### 4/10/2025
-* Working on video
+* Working on video transmission
+* ran into an issue with transmitting at 24.2 GHz
 #### 4/15/2025
 * Working on poster
-#### 4/27/2025
+* met with dr li for advice on our system design
+* Worked on UDP source, throttle block
+#### 4/17/2025
 * Poster
+* Going with audio transmission
+* Using QPSK
+#### 4/21/2025
+* Poster final touches and submision
+#### 4/22/2025
+* Working on the video slide show
+#### 4/24/2025
+* Final poster presentation in atrium
