@@ -114,3 +114,31 @@ You can provide a link to a word doc, google doc, or record our progress right o
 #### 2/27/2025
 * finished making the 8apsk transmission flowchart
 * worked on creating a 8apsk receiving flowchart
+#### 3/4/2025
+* Worked on 8APSK receiving flowchart 
+#### 3/6/2025
+* Continues 8APSK and debugged
+#### 3/18/2025
+* Working on 8APSK
+#### 3/25/2025
+* Working on 8APSK
+#### 3/27/2025
+* Executed tests on the test plan
+#### 4/1/2025
+* Worked on testing
+#### 4/3/2025
+* Working on video transmissions
+#### 4/8/2025
+* Working on video transmissions
+#### 4/10/2025
+* Working on video transmissions
+#### 4/15/2025
+* Working on poster 
+* Decided to scale back to sound transmission with QPSK rather than video
+#### 4/21/2025
+* Turned in final poster for printing
+#### 4/22/2025
+* Peer review
+* Working on 10-minute video
+#### 4/27/2025
+* Final poster presentation and demonstrations!
