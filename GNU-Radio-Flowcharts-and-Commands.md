@@ -1,6 +1,6 @@
 #### GNU Radio Flowcharts and commands
 
-* CMD commands
+**CMD commands
 
 ##
 **UDP simulation follow the order.**
@@ -27,7 +27,7 @@ ffmpeg -re -f v4l2 -i /dev/video0 \
 
 
 ##
-** File .ts simulation and real life 
+**File .ts simulation and real life 
 
 (Gnuradio flowcharts don't work, because of this errors 
 bbdeheader_bb ⚠️ Baseband header invalid (dfl > kbch - 80).
