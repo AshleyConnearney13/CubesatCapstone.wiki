@@ -59,13 +59,3 @@ ffmpeg -f v4l2 -i /dev/video0 -c:v libx264 -preset ultrafast -tune zerolatency -
 * Start the receiver
 
 ffplay -i /tmp/received.ts -vf "fps=30,scale=640:480" -fflags nobuffer
-
-
-
-
-
-
-
-
-
-* 
