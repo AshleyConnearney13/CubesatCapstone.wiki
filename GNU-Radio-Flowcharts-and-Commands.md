@@ -14,6 +14,7 @@
 **GNU Radio Flowcharts and commands**
 
 Flowcharts in the Code tab "cubeSatFlowcharts"
+**READ THE READ ME FILE**
 
                                                        **CMD COMMANDS**
 **UDP simulation follow the order.**
