@@ -307,3 +307,26 @@ Testing of the filter and mixer.
 04/17/2025, Sprint 6
 
 * Working on sending from SDR to SDR.
+
+04/18/2025, Sprint 6
+
+* Working on sending from SDR to SDR.
+
+04/19/2025, Sprint 6
+
+* Working on sending from SDR to SDR.
+
+04/20/2025, Sprint 6
+
+* Working on sending from SDR to SDR.
+
+04/21/2025, Sprint 6
+
+* Trying to fix these error messages
+bbdeheader_bb ⚠️ Baseband header invalid (dfl > kbch - 80).
+bbdeheader_bb ⚠️ Baseband header invalid (dfl not a multiple of 8).
+bbdeheader_bb ⚠️ Baseband header invalid (syncd > dfl).
+
+04/22/2025, Sprint 6
+
+* Trying to fix the error messages still.
