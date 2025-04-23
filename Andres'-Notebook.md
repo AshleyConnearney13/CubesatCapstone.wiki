@@ -330,3 +330,9 @@ Testing of the filter and mixer.
 04/22/2025, Sprint 6
 
 * Trying to fix the error messages still.
+
+04/23/2025
+
+* Organized the project since we ran out of time to complete the demonstration, but it was a success, but the downconverter works. I organized all the Gnuradio needed information with Micah in the Read Me file and in the wiki (GNU Radio Flowcharts and Commands) for future students who may be working on this.
+
+
