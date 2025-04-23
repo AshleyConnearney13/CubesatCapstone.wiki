@@ -333,6 +333,6 @@ Testing of the filter and mixer.
 
 04/23/2025
 
-* Organized the project since we ran out of time to complete the demonstration, but it was a success, but the downconverter works. I organized all the Gnuradio needed information with Micah in the Read Me file and in the wiki (GNU Radio Flowcharts and Commands) for future students who may be working on this.
+* Organized the project since we ran out of time to complete the demonstration, it was a success since the downconverter works, we couldn't get the software to do a streaming video for demonstration (basically another Sr design project apart from making the downconverter). I organized all the Gnuradio needed information with Micah in the **"Read Me file"** and in the **"wiki (GNU Radio Flowcharts and Commands)"** for future students who may be working on this.
 
 
