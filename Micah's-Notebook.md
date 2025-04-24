@@ -337,31 +337,44 @@ dvbstream -f 474000 -bw 8 -m 64qam -cr 3_4 -gi 1_32 -t 8 output.ts
 
 
 #### 03/15/2025
-
+Continued with the above work, testing APSK modulation.
 
 #### 03/18/2025
-
+Assisted team members in installing GNURadio Extension gr-dvbs2rx. Fixed any build errors they may have had when installing.
+* This extension will simplify the encoding/decoding and modulation process for video between the HackRFs.
+* Also continued investigating QPSK errors.
 
 #### 03/20/2025
 
 
 #### 03/25/2025
-
+* Verified ports with Andres to see how video transmission may work on one system.
+* Went back to trying different flowcharts (QPSK without encoding/decoding).
+* Reviewed a promising presentation that may include what we are looking for [Link](https://www.gnuradio.org/grcon/grcon18/presentations/GNU_Radio_Support_for_Real-time_Video_Streaming_over_a_DSA_Network/Debashri_DSA.pdf).
 
 #### 03/27/2025
-
+* Attempted to run the flowcharts and commands Andres made, encountered a block where I cannot install the Virtual Box expansion pack to allow for my webcam to be used on my version.
+* Reviewed Andres' flowcharts as he made them and helped debug the issues encountered. This is the first step before attempting to do this with hardware. 
 
 #### 04/01/2025
-
+* Assisted in the development of the modulation schemes for the UDP transmission and receiving with Andres and Peyton. This is another step towards attempting to achieve this through hardware.
 
 #### 04/03/2025
-
+* Took some videos of the QPSK transmission and reception. This was just to keep a log of how it looked when activating the HackRFs.
+* Reviewed with Andres further on how video transmission could be achieved (modulation and command debugging to make it faster).
 
 #### 04/08/2025
-
+* Hooked up the UDP stream to my developed QPSK flowcharts for transmission and reception. Did not quite work perhaps some more debugging?
 
 #### 04/10/2025
-
+* Met with the professor to find what could be a solution to our issue. He had suggested differing resolution from webcams could be causing issue when receiving the transmission.
 
 #### 04/15/2025
+* Tested with .ts file transmission, could not get it to work on my system. 
 
+#### 04/17/2025
+* Attempted single tone transmission and reception. Could not properly run this either.
+
+#### 04/22/2025
+
+* Updated the github page and branches to contain our changes. Also updated the wiki page to include instructions on how to run the simulated environment.
